@@ -25428,6 +25428,16 @@
 		)
 		(uuid "051f0b52-8c94-4316-bbec-730986eca123")
 	)
+	(label "SMPS_SW"
+		(at 93.98 105.41 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0567b3d6-2c80-4ac4-bbdf-f7d8fa81cd6b")
+	)
 	(label "A15"
 		(at 407.67 248.92 0)
 		(effects
@@ -26240,6 +26250,16 @@
 		)
 		(uuid "8df2f980-44ce-4584-a6f4-a93dbde0661d")
 	)
+	(label "SMPS_FB"
+		(at 96.52 115.57 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8ffc0c77-948a-41e5-8646-b40c1addfa03")
+	)
 	(label "SWCLK"
 		(at 138.43 234.95 0)
 		(effects
@@ -26289,16 +26309,6 @@
 			(justify left bottom)
 		)
 		(uuid "97a34f41-21a9-4a0f-8be2-02aefcf098e0")
-	)
-	(label "FB"
-		(at 110.49 115.57 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "980708d8-d4e0-43f9-a3a0-46f9d000fea2")
 	)
 	(label "UART_RX"
 		(at 138.43 224.79 0)
