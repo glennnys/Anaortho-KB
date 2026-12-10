@@ -1,0 +1,2213 @@
+** Drc report for keyboard.kicad_pcb **
+** Created on 2026-12-10T22:14:02 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 554 DRC violations **
+[annular_width]: Annular width (rule 'Pad Size' min annular width 0,2500 mm; actual 0,2000 mm)
+    Rule: Pad Size; error
+    @(206.7950 mm, 89.4400 mm): PTH pad SH [unconnected-(J1-SHIELD-PadSH)_3] of J1
+[annular_width]: Annular width (rule 'Pad Size' min annular width 0,2500 mm; actual 0,2000 mm)
+    Rule: Pad Size; error
+    @(206.7950 mm, 85.2600 mm): PTH pad SH [unconnected-(J1-SHIELD-PadSH)_1] of J1
+[annular_width]: Annular width (rule 'Pad Size' min annular width 0,2500 mm; actual 0,2000 mm)
+    Rule: Pad Size; error
+    @(198.1550 mm, 89.4400 mm): PTH pad SH [unconnected-(J1-SHIELD-PadSH)] of J1
+[annular_width]: Annular width (rule 'Pad Size' min annular width 0,2500 mm; actual 0,2000 mm)
+    Rule: Pad Size; error
+    @(198.1550 mm, 85.2600 mm): PTH pad SH [unconnected-(J1-SHIELD-PadSH)_2] of J1
+[annular_width]: Annular width (rule 'Pad Size' min annular width 0,2500 mm; actual 0,2000 mm)
+    Rule: Pad Size; error
+    @(208.2250 mm, 170.4250 mm): PTH pad MP [<no net>] of ENC1
+[annular_width]: Annular width (rule 'Pad Size' min annular width 0,2500 mm; actual 0,2000 mm)
+    Rule: Pad Size; error
+    @(197.0250 mm, 170.4250 mm): PTH pad MP [<no net>] of ENC1
+[hole_clearance]: Hole clearance violation (rule 'NPTH with copper around' clearance 0,2000 mm; actual 0,1944 mm)
+    Rule: NPTH with copper around; error
+    @(205.6750 mm, 90.0150 mm): Pad A1 [GND] of J1 on F.Cu
+    @(205.3650 mm, 88.9400 mm): NPTH pad of J1
+[hole_clearance]: Hole clearance violation (rule 'NPTH with copper around' clearance 0,2000 mm; actual 0,1944 mm)
+    Rule: NPTH with copper around; error
+    @(199.2750 mm, 90.0150 mm): Pad A12 [GND] of J1 on F.Cu
+    @(199.5850 mm, 88.9400 mm): NPTH pad of J1
+[hole_clearance]: Hole clearance violation (rule 'NPTH with copper around' clearance 0,2000 mm; actual 0,1944 mm)
+    Rule: NPTH with copper around; error
+    @(199.2750 mm, 90.0150 mm): Pad B1 [GND] of J1 on F.Cu
+    @(199.5850 mm, 88.9400 mm): NPTH pad of J1
+[hole_clearance]: Hole clearance violation (rule 'NPTH with copper around' clearance 0,2000 mm; actual 0,1944 mm)
+    Rule: NPTH with copper around; error
+    @(205.6750 mm, 90.0150 mm): Pad B12 [GND] of J1 on F.Cu
+    @(205.3650 mm, 88.9400 mm): NPTH pad of J1
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(296.4578 mm, 97.8028 mm): Arc of D64 on Edge.Cuts
+    @(295.0500 mm, 98.1700 mm): Pad 1 [GND] of D64 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(296.4578 mm, 100.0372 mm): Arc of D64 on Edge.Cuts
+    @(295.0500 mm, 99.6700 mm): Pad 2 [Net-(D63-DOUT)] of D64 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(299.0922 mm, 100.0372 mm): Arc of D64 on Edge.Cuts
+    @(300.5000 mm, 99.6700 mm): Pad 3 [+5V] of D64 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(299.0922 mm, 97.8028 mm): Arc of D64 on Edge.Cuts
+    @(300.5000 mm, 98.1700 mm): Pad 4 [Net-(D64-DOUT)] of D64 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(127.6422 mm, 157.1872 mm): Arc of D94 on Edge.Cuts
+    @(129.0500 mm, 156.8200 mm): Pad 1 [GND] of D94 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(127.6422 mm, 154.9528 mm): Arc of D94 on Edge.Cuts
+    @(129.0500 mm, 155.3200 mm): Pad 2 [Net-(D94-DIN)] of D94 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(125.0078 mm, 154.9528 mm): Arc of D94 on Edge.Cuts
+    @(123.6000 mm, 155.3200 mm): Pad 3 [+5V] of D94 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(125.0078 mm, 157.1872 mm): Arc of D94 on Edge.Cuts
+    @(123.6000 mm, 156.8200 mm): Pad 4 [Net-(D93-DIN)] of D94 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(241.9422 mm, 157.1872 mm): Arc of D97 on Edge.Cuts
+    @(243.3500 mm, 156.8200 mm): Pad 1 [GND] of D97 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(241.9422 mm, 154.9528 mm): Arc of D97 on Edge.Cuts
+    @(243.3500 mm, 155.3200 mm): Pad 2 [Net-(D97-DIN)] of D97 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(239.3078 mm, 154.9528 mm): Arc of D97 on Edge.Cuts
+    @(237.9000 mm, 155.3200 mm): Pad 3 [+5V] of D97 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(239.3078 mm, 157.1872 mm): Arc of D97 on Edge.Cuts
+    @(237.9000 mm, 156.8200 mm): Pad 4 [Net-(D106-DIN)] of D97 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(125.0078 mm, 135.9028 mm): Arc of D82 on Edge.Cuts
+    @(123.6000 mm, 136.2700 mm): Pad 1 [GND] of D82 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(125.0078 mm, 138.1372 mm): Arc of D82 on Edge.Cuts
+    @(123.6000 mm, 137.7700 mm): Pad 2 [Net-(D81-DOUT)] of D82 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(127.6422 mm, 138.1372 mm): Arc of D82 on Edge.Cuts
+    @(129.0500 mm, 137.7700 mm): Pad 3 [+5V] of D82 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(127.6422 mm, 135.9028 mm): Arc of D82 on Edge.Cuts
+    @(129.0500 mm, 136.2700 mm): Pad 4 [Net-(D82-DOUT)] of D82 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(70.4922 mm, 157.1872 mm): Arc of D91 on Edge.Cuts
+    @(71.9000 mm, 156.8200 mm): Pad 1 [GND] of D91 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(70.4922 mm, 154.9528 mm): Arc of D91 on Edge.Cuts
+    @(71.9000 mm, 155.3200 mm): Pad 2 [Net-(D91-DIN)] of D91 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(67.8578 mm, 154.9528 mm): Arc of D91 on Edge.Cuts
+    @(66.4500 mm, 155.3200 mm): Pad 3 [+5V] of D91 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(67.8578 mm, 157.1872 mm): Arc of D91 on Edge.Cuts
+    @(66.4500 mm, 156.8200 mm): Pad 4 [Net-(D103-DIN)] of D91 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(334.5578 mm, 135.9028 mm): Arc of D90 on Edge.Cuts
+    @(333.1500 mm, 136.2700 mm): Pad 1 [GND] of D90 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(334.5578 mm, 138.1372 mm): Arc of D90 on Edge.Cuts
+    @(333.1500 mm, 137.7700 mm): Pad 2 [Net-(D89-DOUT)] of D90 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(337.1922 mm, 138.1372 mm): Arc of D90 on Edge.Cuts
+    @(338.6000 mm, 137.7700 mm): Pad 3 [+5V] of D90 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(337.1922 mm, 135.9028 mm): Arc of D90 on Edge.Cuts
+    @(338.6000 mm, 136.2700 mm): Pad 4 [Net-(D102-DIN)] of D90 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(144.0578 mm, 97.8028 mm): Arc of D59 on Edge.Cuts
+    @(142.6500 mm, 98.1700 mm): Pad 1 [GND] of D59 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(144.0578 mm, 100.0372 mm): Arc of D59 on Edge.Cuts
+    @(142.6500 mm, 99.6700 mm): Pad 2 [Net-(D58-DOUT)] of D59 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(146.6922 mm, 100.0372 mm): Arc of D59 on Edge.Cuts
+    @(148.1000 mm, 99.6700 mm): Pad 3 [+5V] of D59 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(146.6922 mm, 97.8028 mm): Arc of D59 on Edge.Cuts
+    @(148.1000 mm, 98.1700 mm): Pad 4 [Net-(D59-DOUT)] of D59 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(277.4078 mm, 135.9028 mm): Arc of D87 on Edge.Cuts
+    @(276.0000 mm, 136.2700 mm): Pad 1 [GND] of D87 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(277.4078 mm, 138.1372 mm): Arc of D87 on Edge.Cuts
+    @(276.0000 mm, 137.7700 mm): Pad 2 [Net-(D86-DOUT)] of D87 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(280.0422 mm, 138.1372 mm): Arc of D87 on Edge.Cuts
+    @(281.4500 mm, 137.7700 mm): Pad 3 [+5V] of D87 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(280.0422 mm, 135.9028 mm): Arc of D87 on Edge.Cuts
+    @(281.4500 mm, 136.2700 mm): Pad 4 [Net-(D87-DOUT)] of D87 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(337.1922 mm, 157.1872 mm): Arc of D102 on Edge.Cuts
+    @(338.6000 mm, 156.8200 mm): Pad 1 [GND] of D102 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(337.1922 mm, 154.9528 mm): Arc of D102 on Edge.Cuts
+    @(338.6000 mm, 155.3200 mm): Pad 2 [Net-(D102-DIN)] of D102 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(334.5578 mm, 154.9528 mm): Arc of D102 on Edge.Cuts
+    @(333.1500 mm, 155.3200 mm): Pad 3 [+5V] of D102 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(334.5578 mm, 157.1872 mm): Arc of D102 on Edge.Cuts
+    @(333.1500 mm, 156.8200 mm): Pad 4 [Net-(D101-DIN)] of D102 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(241.9282 mm, 119.0692 mm): Arc of D73 on Edge.Cuts
+    @(243.3360 mm, 118.7020 mm): Pad 1 [GND] of D73 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(241.9282 mm, 116.8348 mm): Arc of D73 on Edge.Cuts
+    @(243.3360 mm, 117.2020 mm): Pad 2 [Net-(D73-DIN)] of D73 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(239.2938 mm, 116.8348 mm): Arc of D73 on Edge.Cuts
+    @(237.8860 mm, 117.2020 mm): Pad 3 [+5V] of D73 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(239.2938 mm, 119.0692 mm): Arc of D73 on Edge.Cuts
+    @(237.8860 mm, 118.7020 mm): Pad 4 [Net-(D73-DOUT)] of D73 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(144.0578 mm, 135.9028 mm): Arc of D83 on Edge.Cuts
+    @(142.6500 mm, 136.2700 mm): Pad 1 [GND] of D83 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(144.0578 mm, 138.1372 mm): Arc of D83 on Edge.Cuts
+    @(142.6500 mm, 137.7700 mm): Pad 2 [Net-(D82-DOUT)] of D83 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(146.6922 mm, 138.1372 mm): Arc of D83 on Edge.Cuts
+    @(148.1000 mm, 137.7700 mm): Pad 3 [+5V] of D83 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(146.6922 mm, 135.9028 mm): Arc of D83 on Edge.Cuts
+    @(148.1000 mm, 136.2700 mm): Pad 4 [Net-(D83-DOUT)] of D83 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(299.0922 mm, 157.1872 mm): Arc of D100 on Edge.Cuts
+    @(300.5000 mm, 156.8200 mm): Pad 1 [GND] of D100 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(299.0922 mm, 154.9528 mm): Arc of D100 on Edge.Cuts
+    @(300.5000 mm, 155.3200 mm): Pad 2 [Net-(D100-DIN)] of D100 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(296.4578 mm, 154.9528 mm): Arc of D100 on Edge.Cuts
+    @(295.0500 mm, 155.3200 mm): Pad 3 [+5V] of D100 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(296.4578 mm, 157.1872 mm): Arc of D100 on Edge.Cuts
+    @(295.0500 mm, 156.8200 mm): Pad 4 [Net-(D100-DOUT)] of D100 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(163.1078 mm, 135.9028 mm): Arc of D84 on Edge.Cuts
+    @(161.7000 mm, 136.2700 mm): Pad 1 [GND] of D84 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(163.1078 mm, 138.1372 mm): Arc of D84 on Edge.Cuts
+    @(161.7000 mm, 137.7700 mm): Pad 2 [Net-(D83-DOUT)] of D84 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(165.7422 mm, 138.1372 mm): Arc of D84 on Edge.Cuts
+    @(167.1500 mm, 137.7700 mm): Pad 3 [+5V] of D84 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(165.7422 mm, 135.9028 mm): Arc of D84 on Edge.Cuts
+    @(167.1500 mm, 136.2700 mm): Pad 4 [Net-(D84-DOUT)] of D84 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(108.5922 mm, 157.1872 mm): Arc of D93 on Edge.Cuts
+    @(110.0000 mm, 156.8200 mm): Pad 1 [GND] of D93 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(108.5922 mm, 154.9528 mm): Arc of D93 on Edge.Cuts
+    @(110.0000 mm, 155.3200 mm): Pad 2 [Net-(D93-DIN)] of D93 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(105.9578 mm, 154.9528 mm): Arc of D93 on Edge.Cuts
+    @(104.5500 mm, 155.3200 mm): Pad 3 [+5V] of D93 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(105.9578 mm, 157.1872 mm): Arc of D93 on Edge.Cuts
+    @(104.5500 mm, 156.8200 mm): Pad 4 [Net-(D92-DIN)] of D93 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(315.5078 mm, 135.9028 mm): Arc of D89 on Edge.Cuts
+    @(314.1000 mm, 136.2700 mm): Pad 1 [GND] of D89 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(315.5078 mm, 138.1372 mm): Arc of D89 on Edge.Cuts
+    @(314.1000 mm, 137.7700 mm): Pad 2 [Net-(D88-DOUT)] of D89 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(318.1422 mm, 138.1372 mm): Arc of D89 on Edge.Cuts
+    @(319.5500 mm, 137.7700 mm): Pad 3 [+5V] of D89 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(318.1422 mm, 135.9028 mm): Arc of D89 on Edge.Cuts
+    @(319.5500 mm, 136.2700 mm): Pad 4 [Net-(D89-DOUT)] of D89 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(277.4078 mm, 97.8028 mm): Arc of D63 on Edge.Cuts
+    @(276.0000 mm, 98.1700 mm): Pad 1 [GND] of D63 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(277.4078 mm, 100.0372 mm): Arc of D63 on Edge.Cuts
+    @(276.0000 mm, 99.6700 mm): Pad 2 [Net-(D62-DOUT)] of D63 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(280.0422 mm, 100.0372 mm): Arc of D63 on Edge.Cuts
+    @(281.4500 mm, 99.6700 mm): Pad 3 [+5V] of D63 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(280.0422 mm, 97.8028 mm): Arc of D63 on Edge.Cuts
+    @(281.4500 mm, 98.1700 mm): Pad 4 [Net-(D63-DOUT)] of D63 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(296.4578 mm, 135.9028 mm): Arc of D88 on Edge.Cuts
+    @(295.0500 mm, 136.2700 mm): Pad 1 [GND] of D88 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(296.4578 mm, 138.1372 mm): Arc of D88 on Edge.Cuts
+    @(295.0500 mm, 137.7700 mm): Pad 2 [Net-(D87-DOUT)] of D88 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(299.0922 mm, 138.1372 mm): Arc of D88 on Edge.Cuts
+    @(300.5000 mm, 137.7700 mm): Pad 3 [+5V] of D88 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(299.0922 mm, 135.9028 mm): Arc of D88 on Edge.Cuts
+    @(300.5000 mm, 136.2700 mm): Pad 4 [Net-(D88-DOUT)] of D88 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(260.9922 mm, 157.1872 mm): Arc of D98 on Edge.Cuts
+    @(262.4000 mm, 156.8200 mm): Pad 1 [GND] of D98 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(260.9922 mm, 154.9528 mm): Arc of D98 on Edge.Cuts
+    @(262.4000 mm, 155.3200 mm): Pad 2 [Net-(D98-DIN)] of D98 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(258.3578 mm, 154.9528 mm): Arc of D98 on Edge.Cuts
+    @(256.9500 mm, 155.3200 mm): Pad 3 [+5V] of D98 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(258.3578 mm, 157.1872 mm): Arc of D98 on Edge.Cuts
+    @(256.9500 mm, 156.8200 mm): Pad 4 [Net-(D97-DIN)] of D98 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(239.3078 mm, 97.8028 mm): Arc of D61 on Edge.Cuts
+    @(237.9000 mm, 98.1700 mm): Pad 1 [GND] of D61 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(239.3078 mm, 100.0372 mm): Arc of D61 on Edge.Cuts
+    @(237.9000 mm, 99.6700 mm): Pad 2 [Net-(D105-DOUT)] of D61 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(241.9422 mm, 100.0372 mm): Arc of D61 on Edge.Cuts
+    @(243.3500 mm, 99.6700 mm): Pad 3 [+5V] of D61 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(241.9422 mm, 97.8028 mm): Arc of D61 on Edge.Cuts
+    @(243.3500 mm, 98.1700 mm): Pad 4 [Net-(D61-DOUT)] of D61 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(260.9922 mm, 119.0872 mm): Arc of D74 on Edge.Cuts
+    @(262.4000 mm, 118.7200 mm): Pad 1 [GND] of D74 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(260.9922 mm, 116.8528 mm): Arc of D74 on Edge.Cuts
+    @(262.4000 mm, 117.2200 mm): Pad 2 [Net-(D74-DIN)] of D74 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(258.3578 mm, 116.8528 mm): Arc of D74 on Edge.Cuts
+    @(256.9500 mm, 117.2200 mm): Pad 3 [+5V] of D74 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(258.3578 mm, 119.0872 mm): Arc of D74 on Edge.Cuts
+    @(256.9500 mm, 118.7200 mm): Pad 4 [Net-(D73-DIN)] of D74 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(144.0578 mm, 174.0028 mm): Arc of D104 on Edge.Cuts
+    @(142.6500 mm, 174.3700 mm): Pad 1 [GND] of D104 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(144.0578 mm, 176.2372 mm): Arc of D104 on Edge.Cuts
+    @(142.6500 mm, 175.8700 mm): Pad 2 [Net-(D103-DOUT)] of D104 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(146.6922 mm, 176.2372 mm): Arc of D104 on Edge.Cuts
+    @(148.1000 mm, 175.8700 mm): Pad 3 [+5V] of D104 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(146.6922 mm, 174.0028 mm): Arc of D104 on Edge.Cuts
+    @(148.1000 mm, 174.3700 mm): Pad 4 [Net-(D104-DOUT)] of D104 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(67.8578 mm, 135.9028 mm): Arc of D79 on Edge.Cuts
+    @(66.4500 mm, 136.2700 mm): Pad 1 [GND] of D79 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(67.8578 mm, 138.1372 mm): Arc of D79 on Edge.Cuts
+    @(66.4500 mm, 137.7700 mm): Pad 2 [Net-(D67-DOUT)] of D79 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(70.4922 mm, 138.1372 mm): Arc of D79 on Edge.Cuts
+    @(71.9000 mm, 137.7700 mm): Pad 3 [+5V] of D79 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(70.4922 mm, 135.9028 mm): Arc of D79 on Edge.Cuts
+    @(71.9000 mm, 136.2700 mm): Pad 4 [Net-(D79-DOUT)] of D79 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(125.0078 mm, 97.7908 mm): Arc of D58 on Edge.Cuts
+    @(123.6000 mm, 98.1580 mm): Pad 1 [GND] of D58 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(125.0078 mm, 100.0252 mm): Arc of D58 on Edge.Cuts
+    @(123.6000 mm, 99.6580 mm): Pad 2 [Net-(D57-DOUT)] of D58 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(127.6422 mm, 100.0252 mm): Arc of D58 on Edge.Cuts
+    @(129.0500 mm, 99.6580 mm): Pad 3 [+5V] of D58 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(127.6422 mm, 97.7908 mm): Arc of D58 on Edge.Cuts
+    @(129.0500 mm, 98.1580 mm): Pad 4 [Net-(D58-DOUT)] of D58 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(163.1078 mm, 97.8028 mm): Arc of D60 on Edge.Cuts
+    @(161.7000 mm, 98.1700 mm): Pad 1 [GND] of D60 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(163.1078 mm, 100.0372 mm): Arc of D60 on Edge.Cuts
+    @(161.7000 mm, 99.6700 mm): Pad 2 [Net-(D59-DOUT)] of D60 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(165.7422 mm, 100.0372 mm): Arc of D60 on Edge.Cuts
+    @(167.1500 mm, 99.6700 mm): Pad 3 [+5V] of D60 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(165.7422 mm, 97.8028 mm): Arc of D60 on Edge.Cuts
+    @(167.1500 mm, 98.1700 mm): Pad 4 [Net-(D60-DOUT)] of D60 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(108.5922 mm, 119.0872 mm): Arc of D69 on Edge.Cuts
+    @(110.0000 mm, 118.7200 mm): Pad 1 [GND] of D69 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(108.5922 mm, 116.8528 mm): Arc of D69 on Edge.Cuts
+    @(110.0000 mm, 117.2200 mm): Pad 2 [Net-(D69-DIN)] of D69 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(105.9578 mm, 116.8528 mm): Arc of D69 on Edge.Cuts
+    @(104.5500 mm, 117.2200 mm): Pad 3 [+5V] of D69 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(105.9578 mm, 119.0872 mm): Arc of D69 on Edge.Cuts
+    @(104.5500 mm, 118.7200 mm): Pad 4 [Net-(D68-DIN)] of D69 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(146.6922 mm, 157.1872 mm): Arc of D95 on Edge.Cuts
+    @(148.1000 mm, 156.8200 mm): Pad 1 [GND] of D95 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(146.6922 mm, 154.9528 mm): Arc of D95 on Edge.Cuts
+    @(148.1000 mm, 155.3200 mm): Pad 2 [Net-(D95-DIN)] of D95 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(144.0578 mm, 154.9528 mm): Arc of D95 on Edge.Cuts
+    @(142.6500 mm, 155.3200 mm): Pad 3 [+5V] of D95 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(144.0578 mm, 157.1872 mm): Arc of D95 on Edge.Cuts
+    @(142.6500 mm, 156.8200 mm): Pad 4 [Net-(D94-DIN)] of D95 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(165.7422 mm, 119.0872 mm): Arc of D72 on Edge.Cuts
+    @(167.1500 mm, 118.7200 mm): Pad 1 [GND] of D72 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(165.7422 mm, 116.8528 mm): Arc of D72 on Edge.Cuts
+    @(167.1500 mm, 117.2200 mm): Pad 2 [Net-(D60-DOUT)] of D72 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(163.1078 mm, 116.8528 mm): Arc of D72 on Edge.Cuts
+    @(161.7000 mm, 117.2200 mm): Pad 3 [+5V] of D72 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(163.1078 mm, 119.0872 mm): Arc of D72 on Edge.Cuts
+    @(161.7000 mm, 118.7200 mm): Pad 4 [Net-(D71-DIN)] of D72 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(258.3578 mm, 97.8028 mm): Arc of D62 on Edge.Cuts
+    @(256.9500 mm, 98.1700 mm): Pad 1 [GND] of D62 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(258.3578 mm, 100.0372 mm): Arc of D62 on Edge.Cuts
+    @(256.9500 mm, 99.6700 mm): Pad 2 [Net-(D61-DOUT)] of D62 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(260.9922 mm, 100.0372 mm): Arc of D62 on Edge.Cuts
+    @(262.4000 mm, 99.6700 mm): Pad 3 [+5V] of D62 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(260.9922 mm, 97.8028 mm): Arc of D62 on Edge.Cuts
+    @(262.4000 mm, 98.1700 mm): Pad 4 [Net-(D62-DOUT)] of D62 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(86.9078 mm, 97.8028 mm): Arc of D56 on Edge.Cuts
+    @(85.5000 mm, 98.1700 mm): Pad 1 [GND] of D56 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(86.9078 mm, 100.0372 mm): Arc of D56 on Edge.Cuts
+    @(85.5000 mm, 99.6700 mm): Pad 2 [Net-(D55-DOUT)] of D56 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(89.5422 mm, 100.0372 mm): Arc of D56 on Edge.Cuts
+    @(90.9500 mm, 99.6700 mm): Pad 3 [+5V] of D56 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(89.5422 mm, 97.8028 mm): Arc of D56 on Edge.Cuts
+    @(90.9500 mm, 98.1700 mm): Pad 4 [Net-(D56-DOUT)] of D56 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(258.3578 mm, 174.0028 mm): Arc of D107 on Edge.Cuts
+    @(256.9500 mm, 174.3700 mm): Pad 1 [GND] of D107 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(258.3578 mm, 176.2372 mm): Arc of D107 on Edge.Cuts
+    @(256.9500 mm, 175.8700 mm): Pad 2 [Net-(D106-DOUT)] of D107 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(260.9922 mm, 176.2372 mm): Arc of D107 on Edge.Cuts
+    @(262.4000 mm, 175.8700 mm): Pad 3 [+5V] of D107 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(260.9922 mm, 174.0028 mm): Arc of D107 on Edge.Cuts
+    @(262.4000 mm, 174.3700 mm): Pad 4 [Net-(D107-DOUT)] of D107 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(146.6922 mm, 119.0872 mm): Arc of D71 on Edge.Cuts
+    @(148.1000 mm, 118.7200 mm): Pad 1 [GND] of D71 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(146.6922 mm, 116.8528 mm): Arc of D71 on Edge.Cuts
+    @(148.1000 mm, 117.2200 mm): Pad 2 [Net-(D71-DIN)] of D71 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(144.0578 mm, 116.8528 mm): Arc of D71 on Edge.Cuts
+    @(142.6500 mm, 117.2200 mm): Pad 3 [+5V] of D71 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(144.0578 mm, 119.0872 mm): Arc of D71 on Edge.Cuts
+    @(142.6500 mm, 118.7200 mm): Pad 4 [Net-(D70-DIN)] of D71 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(70.4922 mm, 119.0872 mm): Arc of D67 on Edge.Cuts
+    @(71.9000 mm, 118.7200 mm): Pad 1 [GND] of D67 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(70.4922 mm, 116.8528 mm): Arc of D67 on Edge.Cuts
+    @(71.9000 mm, 117.2200 mm): Pad 2 [Net-(D67-DIN)] of D67 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(67.8578 mm, 116.8528 mm): Arc of D67 on Edge.Cuts
+    @(66.4500 mm, 117.2200 mm): Pad 3 [+5V] of D67 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(67.8578 mm, 119.0872 mm): Arc of D67 on Edge.Cuts
+    @(66.4500 mm, 118.7200 mm): Pad 4 [Net-(D67-DOUT)] of D67 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(315.5078 mm, 97.8028 mm): Arc of D65 on Edge.Cuts
+    @(314.1000 mm, 98.1700 mm): Pad 1 [GND] of D65 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(315.5078 mm, 100.0372 mm): Arc of D65 on Edge.Cuts
+    @(314.1000 mm, 99.6700 mm): Pad 2 [Net-(D64-DOUT)] of D65 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(318.1422 mm, 100.0372 mm): Arc of D65 on Edge.Cuts
+    @(319.5500 mm, 99.6700 mm): Pad 3 [+5V] of D65 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(318.1422 mm, 97.8028 mm): Arc of D65 on Edge.Cuts
+    @(319.5500 mm, 98.1700 mm): Pad 4 [Net-(D65-DOUT)] of D65 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(280.0422 mm, 119.0872 mm): Arc of D75 on Edge.Cuts
+    @(281.4500 mm, 118.7200 mm): Pad 1 [GND] of D75 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(280.0422 mm, 116.8528 mm): Arc of D75 on Edge.Cuts
+    @(281.4500 mm, 117.2200 mm): Pad 2 [Net-(D75-DIN)] of D75 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(277.4078 mm, 116.8528 mm): Arc of D75 on Edge.Cuts
+    @(276.0000 mm, 117.2200 mm): Pad 3 [+5V] of D75 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(277.4078 mm, 119.0872 mm): Arc of D75 on Edge.Cuts
+    @(276.0000 mm, 118.7200 mm): Pad 4 [Net-(D74-DIN)] of D75 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(165.7422 mm, 157.1872 mm): Arc of D96 on Edge.Cuts
+    @(167.1500 mm, 156.8200 mm): Pad 1 [GND] of D96 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(165.7422 mm, 154.9528 mm): Arc of D96 on Edge.Cuts
+    @(167.1500 mm, 155.3200 mm): Pad 2 [Net-(D84-DOUT)] of D96 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(163.1078 mm, 154.9528 mm): Arc of D96 on Edge.Cuts
+    @(161.7000 mm, 155.3200 mm): Pad 3 [+5V] of D96 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(163.1078 mm, 157.1872 mm): Arc of D96 on Edge.Cuts
+    @(161.7000 mm, 156.8200 mm): Pad 4 [Net-(D95-DIN)] of D96 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(299.0922 mm, 119.0872 mm): Arc of D76 on Edge.Cuts
+    @(300.5000 mm, 118.7200 mm): Pad 1 [GND] of D76 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(299.0922 mm, 116.8528 mm): Arc of D76 on Edge.Cuts
+    @(300.5000 mm, 117.2200 mm): Pad 2 [Net-(D76-DIN)] of D76 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(296.4578 mm, 116.8528 mm): Arc of D76 on Edge.Cuts
+    @(295.0500 mm, 117.2200 mm): Pad 3 [+5V] of D76 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(296.4578 mm, 119.0872 mm): Arc of D76 on Edge.Cuts
+    @(295.0500 mm, 118.7200 mm): Pad 4 [Net-(D75-DIN)] of D76 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(125.0078 mm, 174.0028 mm): Arc of D103 on Edge.Cuts
+    @(123.6000 mm, 174.3700 mm): Pad 1 [GND] of D103 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(125.0078 mm, 176.2372 mm): Arc of D103 on Edge.Cuts
+    @(123.6000 mm, 175.8700 mm): Pad 2 [Net-(D103-DIN)] of D103 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(127.6422 mm, 176.2372 mm): Arc of D103 on Edge.Cuts
+    @(129.0500 mm, 175.8700 mm): Pad 3 [+5V] of D103 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(127.6422 mm, 174.0028 mm): Arc of D103 on Edge.Cuts
+    @(129.0500 mm, 174.3700 mm): Pad 4 [Net-(D103-DOUT)] of D103 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(89.5422 mm, 157.1872 mm): Arc of D92 on Edge.Cuts
+    @(90.9500 mm, 156.8200 mm): Pad 1 [GND] of D92 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(89.5422 mm, 154.9528 mm): Arc of D92 on Edge.Cuts
+    @(90.9500 mm, 155.3200 mm): Pad 2 [Net-(D92-DIN)] of D92 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(86.9078 mm, 154.9528 mm): Arc of D92 on Edge.Cuts
+    @(85.5000 mm, 155.3200 mm): Pad 3 [+5V] of D92 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(86.9078 mm, 157.1872 mm): Arc of D92 on Edge.Cuts
+    @(85.5000 mm, 156.8200 mm): Pad 4 [Net-(D91-DIN)] of D92 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(127.6422 mm, 119.0872 mm): Arc of D70 on Edge.Cuts
+    @(129.0500 mm, 118.7200 mm): Pad 1 [GND] of D70 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(127.6422 mm, 116.8528 mm): Arc of D70 on Edge.Cuts
+    @(129.0500 mm, 117.2200 mm): Pad 2 [Net-(D70-DIN)] of D70 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(125.0078 mm, 116.8528 mm): Arc of D70 on Edge.Cuts
+    @(123.6000 mm, 117.2200 mm): Pad 3 [+5V] of D70 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(125.0078 mm, 119.0872 mm): Arc of D70 on Edge.Cuts
+    @(123.6000 mm, 118.7200 mm): Pad 4 [Net-(D69-DIN)] of D70 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(67.8578 mm, 97.8028 mm): Arc of D55 on Edge.Cuts
+    @(66.4500 mm, 98.1700 mm): Pad 1 [GND] of D55 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(67.8578 mm, 100.0372 mm): Arc of D55 on Edge.Cuts
+    @(66.4500 mm, 99.6700 mm): Pad 2 [/RGB_I] of D55 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(70.4922 mm, 100.0372 mm): Arc of D55 on Edge.Cuts
+    @(71.9000 mm, 99.6700 mm): Pad 3 [+5V] of D55 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(70.4922 mm, 97.8028 mm): Arc of D55 on Edge.Cuts
+    @(71.9000 mm, 98.1700 mm): Pad 4 [Net-(D55-DOUT)] of D55 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(239.3078 mm, 135.9028 mm): Arc of D85 on Edge.Cuts
+    @(237.9000 mm, 136.2700 mm): Pad 1 [GND] of D85 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(239.3078 mm, 138.1372 mm): Arc of D85 on Edge.Cuts
+    @(237.9000 mm, 137.7700 mm): Pad 2 [Net-(D73-DOUT)] of D85 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(241.9422 mm, 138.1372 mm): Arc of D85 on Edge.Cuts
+    @(243.3500 mm, 137.7700 mm): Pad 3 [+5V] of D85 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(241.9422 mm, 135.9028 mm): Arc of D85 on Edge.Cuts
+    @(243.3500 mm, 136.2700 mm): Pad 4 [Net-(D85-DOUT)] of D85 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(318.1422 mm, 119.0872 mm): Arc of D77 on Edge.Cuts
+    @(319.5500 mm, 118.7200 mm): Pad 1 [GND] of D77 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(318.1422 mm, 116.8528 mm): Arc of D77 on Edge.Cuts
+    @(319.5500 mm, 117.2200 mm): Pad 2 [Net-(D77-DIN)] of D77 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(315.5078 mm, 116.8528 mm): Arc of D77 on Edge.Cuts
+    @(314.1000 mm, 117.2200 mm): Pad 3 [+5V] of D77 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(315.5078 mm, 119.0872 mm): Arc of D77 on Edge.Cuts
+    @(314.1000 mm, 118.7200 mm): Pad 4 [Net-(D76-DIN)] of D77 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(163.1078 mm, 174.0028 mm): Arc of D105 on Edge.Cuts
+    @(161.7000 mm, 174.3700 mm): Pad 1 [GND] of D105 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(163.1078 mm, 176.2372 mm): Arc of D105 on Edge.Cuts
+    @(161.7000 mm, 175.8700 mm): Pad 2 [Net-(D104-DOUT)] of D105 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(165.7422 mm, 176.2372 mm): Arc of D105 on Edge.Cuts
+    @(167.1500 mm, 175.8700 mm): Pad 3 [+5V] of D105 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(165.7422 mm, 174.0028 mm): Arc of D105 on Edge.Cuts
+    @(167.1500 mm, 174.3700 mm): Pad 4 [Net-(D105-DOUT)] of D105 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(89.5422 mm, 119.0872 mm): Arc of D68 on Edge.Cuts
+    @(90.9500 mm, 118.7200 mm): Pad 1 [GND] of D68 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(89.5422 mm, 116.8528 mm): Arc of D68 on Edge.Cuts
+    @(90.9500 mm, 117.2200 mm): Pad 2 [Net-(D68-DIN)] of D68 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(86.9078 mm, 116.8528 mm): Arc of D68 on Edge.Cuts
+    @(85.5000 mm, 117.2200 mm): Pad 3 [+5V] of D68 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(86.9078 mm, 119.0872 mm): Arc of D68 on Edge.Cuts
+    @(85.5000 mm, 118.7200 mm): Pad 4 [Net-(D67-DIN)] of D68 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(318.1422 mm, 157.1872 mm): Arc of D101 on Edge.Cuts
+    @(319.5500 mm, 156.8200 mm): Pad 1 [GND] of D101 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(318.1422 mm, 154.9528 mm): Arc of D101 on Edge.Cuts
+    @(319.5500 mm, 155.3200 mm): Pad 2 [Net-(D101-DIN)] of D101 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(315.5078 mm, 154.9528 mm): Arc of D101 on Edge.Cuts
+    @(314.1000 mm, 155.3200 mm): Pad 3 [+5V] of D101 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(315.5078 mm, 157.1872 mm): Arc of D101 on Edge.Cuts
+    @(314.1000 mm, 156.8200 mm): Pad 4 [Net-(D100-DIN)] of D101 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(105.9578 mm, 97.8028 mm): Arc of D57 on Edge.Cuts
+    @(104.5500 mm, 98.1700 mm): Pad 1 [GND] of D57 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(105.9578 mm, 100.0372 mm): Arc of D57 on Edge.Cuts
+    @(104.5500 mm, 99.6700 mm): Pad 2 [Net-(D56-DOUT)] of D57 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(108.5922 mm, 100.0372 mm): Arc of D57 on Edge.Cuts
+    @(110.0000 mm, 99.6700 mm): Pad 3 [+5V] of D57 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(108.5922 mm, 97.8028 mm): Arc of D57 on Edge.Cuts
+    @(110.0000 mm, 98.1700 mm): Pad 4 [Net-(D57-DOUT)] of D57 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(277.4078 mm, 174.0028 mm): Arc of D108 on Edge.Cuts
+    @(276.0000 mm, 174.3700 mm): Pad 1 [GND] of D108 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(277.4078 mm, 176.2372 mm): Arc of D108 on Edge.Cuts
+    @(276.0000 mm, 175.8700 mm): Pad 2 [Net-(D107-DOUT)] of D108 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(280.0422 mm, 176.2372 mm): Arc of D108 on Edge.Cuts
+    @(281.4500 mm, 175.8700 mm): Pad 3 [+5V] of D108 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(280.0422 mm, 174.0028 mm): Arc of D108 on Edge.Cuts
+    @(281.4500 mm, 174.3700 mm): Pad 4 [/RGB_O] of D108 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(258.3578 mm, 135.9028 mm): Arc of D86 on Edge.Cuts
+    @(256.9500 mm, 136.2700 mm): Pad 1 [GND] of D86 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(258.3578 mm, 138.1372 mm): Arc of D86 on Edge.Cuts
+    @(256.9500 mm, 137.7700 mm): Pad 2 [Net-(D85-DOUT)] of D86 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(260.9922 mm, 138.1372 mm): Arc of D86 on Edge.Cuts
+    @(262.4000 mm, 137.7700 mm): Pad 3 [+5V] of D86 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(260.9922 mm, 135.9028 mm): Arc of D86 on Edge.Cuts
+    @(262.4000 mm, 136.2700 mm): Pad 4 [Net-(D86-DOUT)] of D86 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(337.1922 mm, 119.0872 mm): Arc of D78 on Edge.Cuts
+    @(338.6000 mm, 118.7200 mm): Pad 1 [GND] of D78 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(337.1922 mm, 116.8528 mm): Arc of D78 on Edge.Cuts
+    @(338.6000 mm, 117.2200 mm): Pad 2 [Net-(D66-DOUT)] of D78 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(334.5578 mm, 116.8528 mm): Arc of D78 on Edge.Cuts
+    @(333.1500 mm, 117.2200 mm): Pad 3 [+5V] of D78 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(334.5578 mm, 119.0872 mm): Arc of D78 on Edge.Cuts
+    @(333.1500 mm, 118.7200 mm): Pad 4 [Net-(D77-DIN)] of D78 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(239.3078 mm, 174.0028 mm): Arc of D106 on Edge.Cuts
+    @(237.9000 mm, 174.3700 mm): Pad 1 [GND] of D106 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(239.3078 mm, 176.2372 mm): Arc of D106 on Edge.Cuts
+    @(237.9000 mm, 175.8700 mm): Pad 2 [Net-(D106-DIN)] of D106 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0,3000 mm; actual 0,2467 mm)
+    Rule: board setup constraints edge; error
+    @(241.9422 mm, 176.2372 mm): Arc of D106 on Edge.Cuts
+    @(243.3500 mm, 175.8700 mm): Pad 3 [+5V] of D106 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(336.3735 mm, 108.5020 mm): Pad 1 [+3.3V] of TMR24 on B.Cu
+    @(338.4150 mm, 108.4450 mm): PTH pad 1 [Net-(D24-A)] of SW24
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(262.2150 mm, 108.4450 mm): PTH pad 1 [Net-(D20-A)] of SW20
+    @(260.1735 mm, 108.5020 mm): Pad 1 [+3.3V] of TMR20 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(260.1735 mm, 127.5520 mm): Pad 1 [+3.3V] of TMR32 on B.Cu
+    @(262.2150 mm, 127.4950 mm): PTH pad 1 [Net-(D32-A)] of SW32
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(128.8650 mm, 127.4950 mm): PTH pad 1 [Net-(D28-A)] of SW28
+    @(126.8235 mm, 127.5520 mm): Pad 1 [+3.3V] of TMR28 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(300.3150 mm, 108.4450 mm): PTH pad 1 [Net-(D22-A)] of SW22
+    @(298.2735 mm, 108.5020 mm): Pad 1 [+3.3V] of TMR22 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(69.6735 mm, 127.5520 mm): Pad 1 [+3.3V] of TMR25 on B.Cu
+    @(71.7150 mm, 127.4950 mm): PTH pad 1 [Net-(D25-A)] of SW25
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(317.3235 mm, 146.6020 mm): Pad 1 [+3.3V] of TMR47 on B.Cu
+    @(319.3650 mm, 146.5450 mm): PTH pad 1 [Net-(D47-A)] of SW47
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(147.9150 mm, 165.5950 mm): PTH pad 1 [Net-(D50-A)] of SW50
+    @(145.8735 mm, 165.6520 mm): Pad 1 [+3.3V] of TMR50 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(128.8650 mm, 89.3950 mm): PTH pad 1 [Net-(D4-A)] of SW4
+    @(126.8235 mm, 89.4520 mm): Pad 1 [+3.3V] of TMR4 on B.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(195.8605 mm, 114.8862 mm): Pad 1 [+3.3V] of MCU1 on F.Cu
+    @(196.2141 mm, 115.2397 mm): Pad 2 [/ENC_P] of MCU1 on F.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(336.3735 mm, 89.4520 mm): Pad 1 [+3.3V] of TMR12 on B.Cu
+    @(338.4150 mm, 89.3950 mm): PTH pad 1 [Net-(D12-A)] of SW12
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(243.1650 mm, 165.5950 mm): PTH pad 1 [Net-(D52-A)] of SW52
+    @(241.1235 mm, 165.6520 mm): Pad 1 [+3.3V] of TMR52 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(279.2235 mm, 146.6020 mm): Pad 1 [+3.3V] of TMR45 on B.Cu
+    @(281.2650 mm, 146.5450 mm): PTH pad 1 [Net-(D45-A)] of SW45
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(88.7235 mm, 127.5520 mm): Pad 1 [+3.3V] of TMR26 on B.Cu
+    @(90.7650 mm, 127.4950 mm): PTH pad 1 [Net-(D26-A)] of SW26
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(196.2141 mm, 115.2397 mm): Pad 2 [/ENC_P] of MCU1 on F.Cu
+    @(196.5676 mm, 115.5933 mm): Pad 3 [/ENC_A] of MCU1 on F.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(241.1235 mm, 108.5020 mm): Pad 1 [+3.3V] of TMR19 on B.Cu
+    @(243.1650 mm, 108.4450 mm): PTH pad 1 [Net-(D19-A)] of SW19
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(196.5676 mm, 115.5933 mm): Pad 3 [/ENC_A] of MCU1 on F.Cu
+    @(196.9212 mm, 115.9468 mm): Pad 4 [/ENC_B] of MCU1 on F.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(298.2735 mm, 146.6020 mm): Pad 1 [+3.3V] of TMR46 on B.Cu
+    @(300.3150 mm, 146.5450 mm): PTH pad 1 [Net-(D46-A)] of SW46
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(166.9650 mm, 89.3950 mm): PTH pad 1 [Net-(D6-A)] of SW6
+    @(164.9235 mm, 89.4520 mm): Pad 1 [+3.3V] of TMR6 on B.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(196.9212 mm, 115.9468 mm): Pad 4 [/ENC_B] of MCU1 on F.Cu
+    @(197.2747 mm, 116.3004 mm): Pad 5 [/HSE_IN] of MCU1 on F.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(107.7735 mm, 127.5520 mm): Pad 1 [+3.3V] of TMR27 on B.Cu
+    @(109.8150 mm, 127.4950 mm): PTH pad 1 [Net-(D27-A)] of SW27
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(90.7650 mm, 108.4450 mm): PTH pad 1 [Net-(D14-A)] of SW14
+    @(88.7235 mm, 108.5020 mm): Pad 1 [+3.3V] of TMR14 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(260.1735 mm, 89.4520 mm): Pad 1 [+3.3V] of TMR8 on B.Cu
+    @(262.2150 mm, 89.3950 mm): PTH pad 1 [Net-(D8-A)] of SW8
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(300.3150 mm, 127.4950 mm): PTH pad 1 [Net-(D34-A)] of SW34
+    @(298.2735 mm, 127.5520 mm): Pad 1 [+3.3V] of TMR34 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(71.7150 mm, 108.4450 mm): PTH pad 1 [Net-(D13-A)] of SW13
+    @(69.6735 mm, 108.5020 mm): Pad 1 [+3.3V] of TMR13 on B.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(197.2747 mm, 116.3004 mm): Pad 5 [/HSE_IN] of MCU1 on F.Cu
+    @(197.6283 mm, 116.6539 mm): Pad 6 [/HSE_OUT] of MCU1 on F.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(126.8235 mm, 146.6020 mm): Pad 1 [+3.3V] of TMR40 on B.Cu
+    @(128.8650 mm, 146.5450 mm): PTH pad 1 [Net-(D40-A)] of SW40
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(197.6283 mm, 116.6539 mm): Pad 6 [/HSE_OUT] of MCU1 on F.Cu
+    @(197.9818 mm, 117.0075 mm): Pad 7 [/NRST] of MCU1 on F.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(88.7235 mm, 89.4520 mm): Pad 1 [+3.3V] of TMR2 on B.Cu
+    @(90.7650 mm, 89.3950 mm): PTH pad 1 [Net-(D2-A)] of SW2
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(319.3650 mm, 108.4450 mm): PTH pad 1 [Net-(D23-A)] of SW23
+    @(317.3235 mm, 108.5020 mm): Pad 1 [+3.3V] of TMR23 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(147.9150 mm, 127.4950 mm): PTH pad 1 [Net-(D29-A)] of SW29
+    @(145.8735 mm, 127.5520 mm): Pad 1 [+3.3V] of TMR29 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(145.8735 mm, 108.5020 mm): Pad 1 [+3.3V] of TMR17 on B.Cu
+    @(147.9150 mm, 108.4450 mm): PTH pad 1 [Net-(D17-A)] of SW17
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(241.1235 mm, 127.5520 mm): Pad 1 [+3.3V] of TMR31 on B.Cu
+    @(243.1650 mm, 127.4950 mm): PTH pad 1 [Net-(D31-A)] of SW31
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(71.7150 mm, 146.5450 mm): PTH pad 1 [Net-(D37-A)] of SW37
+    @(69.6735 mm, 146.6020 mm): Pad 1 [+3.3V] of TMR37 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(338.4150 mm, 146.5450 mm): PTH pad 1 [Net-(D48-A)] of SW48
+    @(336.3735 mm, 146.6020 mm): Pad 1 [+3.3V] of TMR48 on B.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(197.9818 mm, 117.0075 mm): Pad 7 [/NRST] of MCU1 on F.Cu
+    @(198.3354 mm, 117.3611 mm): Pad 8 [/PC0] of MCU1 on F.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(281.2650 mm, 165.5950 mm): PTH pad 1 [Net-(D54-A)] of SW54
+    @(279.2235 mm, 165.6520 mm): Pad 1 [+3.3V] of TMR54 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(338.4150 mm, 127.4950 mm): PTH pad 1 [Net-(D36-A)] of SW36
+    @(336.3735 mm, 127.5520 mm): Pad 1 [+3.3V] of TMR36 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(279.2235 mm, 89.4520 mm): Pad 1 [+3.3V] of TMR9 on B.Cu
+    @(281.2650 mm, 89.3950 mm): PTH pad 1 [Net-(D9-A)] of SW9
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(198.3354 mm, 117.3611 mm): Pad 8 [/PC0] of MCU1 on F.Cu
+    @(198.6889 mm, 117.7146 mm): Pad 9 [/R0] of MCU1 on F.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(126.8235 mm, 108.5020 mm): Pad 1 [+3.3V] of TMR16 on B.Cu
+    @(128.8650 mm, 108.4450 mm): PTH pad 1 [Net-(D16-A)] of SW16
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(198.6889 mm, 117.7146 mm): Pad 9 [/R0] of MCU1 on F.Cu
+    @(199.0425 mm, 118.0682 mm): Pad 10 [/R1] of MCU1 on F.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(279.2235 mm, 127.5520 mm): Pad 1 [+3.3V] of TMR33 on B.Cu
+    @(281.2650 mm, 127.4950 mm): PTH pad 1 [Net-(D33-A)] of SW33
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(88.7235 mm, 146.6020 mm): Pad 1 [+3.3V] of TMR38 on B.Cu
+    @(90.7650 mm, 146.5450 mm): PTH pad 1 [Net-(D38-A)] of SW38
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(199.0425 mm, 118.0682 mm): Pad 10 [/R1] of MCU1 on F.Cu
+    @(199.3961 mm, 118.4217 mm): Pad 11 [/R2] of MCU1 on F.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(109.8150 mm, 146.5450 mm): PTH pad 1 [Net-(D39-A)] of SW39
+    @(107.7735 mm, 146.6020 mm): Pad 1 [+3.3V] of TMR39 on B.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(199.3961 mm, 118.4217 mm): Pad 11 [/R2] of MCU1 on F.Cu
+    @(199.7496 mm, 118.7753 mm): Pad 12 [GND] of MCU1 on F.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(164.9235 mm, 165.6520 mm): Pad 1 [+3.3V] of TMR51 on B.Cu
+    @(166.9650 mm, 165.5950 mm): PTH pad 1 [Net-(D51-A)] of SW51
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(300.3150 mm, 89.3950 mm): PTH pad 1 [Net-(D10-A)] of SW10
+    @(298.2735 mm, 89.4520 mm): Pad 1 [+3.3V] of TMR10 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(107.7735 mm, 108.5020 mm): Pad 1 [+3.3V] of TMR15 on B.Cu
+    @(109.8150 mm, 108.4450 mm): PTH pad 1 [Net-(D15-A)] of SW15
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(199.7496 mm, 118.7753 mm): Pad 12 [GND] of MCU1 on F.Cu
+    @(200.1032 mm, 119.1288 mm): Pad 13 [+3.3VA] of MCU1 on F.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(241.1235 mm, 146.6020 mm): Pad 1 [+3.3V] of TMR43 on B.Cu
+    @(243.1650 mm, 146.5450 mm): PTH pad 1 [Net-(D43-A)] of SW43
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(317.3235 mm, 89.4520 mm): Pad 1 [+3.3V] of TMR11 on B.Cu
+    @(319.3650 mm, 89.3950 mm): PTH pad 1 [Net-(D11-A)] of SW11
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(200.1032 mm, 119.1288 mm): Pad 13 [+3.3VA] of MCU1 on F.Cu
+    @(200.4567 mm, 119.4824 mm): Pad 14 [/A0] of MCU1 on F.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(260.1735 mm, 146.6020 mm): Pad 1 [+3.3V] of TMR44 on B.Cu
+    @(262.2150 mm, 146.5450 mm): PTH pad 1 [Net-(D44-A)] of SW44
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(200.4567 mm, 119.4824 mm): Pad 14 [/A0] of MCU1 on F.Cu
+    @(200.8103 mm, 119.8359 mm): Pad 15 [/A1] of MCU1 on F.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(164.9235 mm, 127.5520 mm): Pad 1 [+3.3V] of TMR30 on B.Cu
+    @(166.9650 mm, 127.4950 mm): PTH pad 1 [Net-(D30-A)] of SW30
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(145.8735 mm, 146.6020 mm): Pad 1 [+3.3V] of TMR41 on B.Cu
+    @(147.9150 mm, 146.5450 mm): PTH pad 1 [Net-(D41-A)] of SW41
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(205.6750 mm, 90.0150 mm): Pad A1 [GND] of J1 on F.Cu
+    @(204.8750 mm, 90.0150 mm): Pad A4 [+5V] of J1 on F.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(69.6735 mm, 89.4520 mm): Pad 1 [+3.3V] of TMR1 on B.Cu
+    @(71.7150 mm, 89.3950 mm): PTH pad 1 [Net-(D1-A)] of SW1
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(205.6750 mm, 90.0150 mm): Pad A1 [GND] of J1 on F.Cu
+    @(204.8750 mm, 90.0150 mm): Pad B9 [+5V] of J1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(200.8103 mm, 119.8359 mm): Pad 15 [/A1] of MCU1 on F.Cu
+    @(201.1638 mm, 120.1895 mm): Pad 16 [/A2] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(204.8750 mm, 90.0150 mm): Pad A4 [+5V] of J1 on F.Cu
+    @(204.2250 mm, 90.0150 mm): Pad B8 [unconnected-(J1-SBU2-PadB8)] of J1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(204.8750 mm, 90.0150 mm): Pad A4 [+5V] of J1 on F.Cu
+    @(205.6750 mm, 90.0150 mm): Pad B12 [GND] of J1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(203.8862 mm, 120.1895 mm): Pad 17 [/A3] of MCU1 on F.Cu
+    @(204.2397 mm, 119.8359 mm): Pad 18 [GND] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(203.7250 mm, 90.0150 mm): Pad A5 [/CC1] of J1 on F.Cu
+    @(204.2250 mm, 90.0150 mm): Pad B8 [unconnected-(J1-SBU2-PadB8)] of J1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(203.7250 mm, 90.0150 mm): Pad A5 [/CC1] of J1 on F.Cu
+    @(203.2250 mm, 90.0150 mm): Pad B7 [/D-] of J1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(202.7250 mm, 90.0150 mm): Pad A6 [/D+] of J1 on F.Cu
+    @(202.2250 mm, 90.0150 mm): Pad A7 [/D-] of J1 on F.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(317.3235 mm, 127.5520 mm): Pad 1 [+3.3V] of TMR35 on B.Cu
+    @(319.3650 mm, 127.4950 mm): PTH pad 1 [Net-(D35-A)] of SW35
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(202.7250 mm, 90.0150 mm): Pad A6 [/D+] of J1 on F.Cu
+    @(203.2250 mm, 90.0150 mm): Pad B7 [/D-] of J1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(204.2397 mm, 119.8359 mm): Pad 18 [GND] of MCU1 on F.Cu
+    @(204.5933 mm, 119.4824 mm): Pad 19 [+3.3V] of MCU1 on F.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(145.8735 mm, 89.4520 mm): Pad 1 [+3.3V] of TMR5 on B.Cu
+    @(147.9150 mm, 89.3950 mm): PTH pad 1 [Net-(D5-A)] of SW5
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(202.2250 mm, 90.0150 mm): Pad A7 [/D-] of J1 on F.Cu
+    @(201.7250 mm, 90.0150 mm): Pad B6 [/D+] of J1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(204.5933 mm, 119.4824 mm): Pad 19 [+3.3V] of MCU1 on F.Cu
+    @(204.9468 mm, 119.1288 mm): Pad 20 [/A4] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(201.2250 mm, 90.0150 mm): Pad A8 [unconnected-(J1-SBU1-PadA8)] of J1 on F.Cu
+    @(200.7250 mm, 90.0150 mm): Pad B5 [/CC2] of J1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(204.9468 mm, 119.1288 mm): Pad 20 [/A4] of MCU1 on F.Cu
+    @(205.3004 mm, 118.7753 mm): Pad 21 [/A5] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(201.2250 mm, 90.0150 mm): Pad A8 [unconnected-(J1-SBU1-PadA8)] of J1 on F.Cu
+    @(201.7250 mm, 90.0150 mm): Pad B6 [/D+] of J1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(200.0750 mm, 90.0150 mm): Pad A9 [+5V] of J1 on F.Cu
+    @(199.2750 mm, 90.0150 mm): Pad A12 [GND] of J1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(200.0750 mm, 90.0150 mm): Pad A9 [+5V] of J1 on F.Cu
+    @(199.2750 mm, 90.0150 mm): Pad B1 [GND] of J1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(200.0750 mm, 90.0150 mm): Pad A9 [+5V] of J1 on F.Cu
+    @(200.7250 mm, 90.0150 mm): Pad B5 [/CC2] of J1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(199.2750 mm, 90.0150 mm): Pad A12 [GND] of J1 on F.Cu
+    @(200.0750 mm, 90.0150 mm): Pad B4 [+5V] of J1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(199.2750 mm, 90.0150 mm): Pad B1 [GND] of J1 on F.Cu
+    @(200.0750 mm, 90.0150 mm): Pad B4 [+5V] of J1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(205.3004 mm, 118.7753 mm): Pad 21 [/A5] of MCU1 on F.Cu
+    @(205.6539 mm, 118.4217 mm): Pad 22 [/A6] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(200.0750 mm, 90.0150 mm): Pad B4 [+5V] of J1 on F.Cu
+    @(200.7250 mm, 90.0150 mm): Pad B5 [/CC2] of J1 on F.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(164.9235 mm, 108.5020 mm): Pad 1 [+3.3V] of TMR18 on B.Cu
+    @(166.9650 mm, 108.4450 mm): PTH pad 1 [Net-(D18-A)] of SW18
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(164.9235 mm, 146.6020 mm): Pad 1 [+3.3V] of TMR42 on B.Cu
+    @(166.9650 mm, 146.5450 mm): PTH pad 1 [Net-(D42-A)] of SW42
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(204.2250 mm, 90.0150 mm): Pad B8 [unconnected-(J1-SBU2-PadB8)] of J1 on F.Cu
+    @(204.8750 mm, 90.0150 mm): Pad B9 [+5V] of J1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(204.8750 mm, 90.0150 mm): Pad B9 [+5V] of J1 on F.Cu
+    @(205.6750 mm, 90.0150 mm): Pad B12 [GND] of J1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(205.6539 mm, 118.4217 mm): Pad 22 [/A6] of MCU1 on F.Cu
+    @(206.0075 mm, 118.0682 mm): Pad 23 [/PA7] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(206.0075 mm, 118.0682 mm): Pad 23 [/PA7] of MCU1 on F.Cu
+    @(206.3611 mm, 117.7146 mm): Pad 24 [/R3] of MCU1 on F.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(279.2235 mm, 108.5020 mm): Pad 1 [+3.3V] of TMR21 on B.Cu
+    @(281.2650 mm, 108.4450 mm): PTH pad 1 [Net-(D21-A)] of SW21
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(206.3611 mm, 117.7146 mm): Pad 24 [/R3] of MCU1 on F.Cu
+    @(206.7146 mm, 117.3611 mm): Pad 25 [/R4] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(206.7146 mm, 117.3611 mm): Pad 25 [/R4] of MCU1 on F.Cu
+    @(207.0682 mm, 117.0075 mm): Pad 26 [/S0] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(207.0682 mm, 117.0075 mm): Pad 26 [/S0] of MCU1 on F.Cu
+    @(207.4217 mm, 116.6539 mm): Pad 27 [/S1] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(207.4217 mm, 116.6539 mm): Pad 27 [/S1] of MCU1 on F.Cu
+    @(207.7753 mm, 116.3004 mm): Pad 28 [/S2] of MCU1 on F.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(241.1235 mm, 89.4520 mm): Pad 1 [+3.3V] of TMR7 on B.Cu
+    @(243.1650 mm, 89.3950 mm): PTH pad 1 [Net-(D7-A)] of SW7
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(260.1735 mm, 165.6520 mm): Pad 1 [+3.3V] of TMR53 on B.Cu
+    @(262.2150 mm, 165.5950 mm): PTH pad 1 [Net-(D53-A)] of SW53
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(207.7753 mm, 116.3004 mm): Pad 28 [/S2] of MCU1 on F.Cu
+    @(208.1288 mm, 115.9468 mm): Pad 29 [/PB10] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(208.1288 mm, 115.9468 mm): Pad 29 [/PB10] of MCU1 on F.Cu
+    @(208.4824 mm, 115.5933 mm): Pad 30 [/VCAP] of MCU1 on F.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(107.7735 mm, 89.4520 mm): Pad 1 [+3.3V] of TMR3 on B.Cu
+    @(109.8150 mm, 89.3950 mm): PTH pad 1 [Net-(D3-A)] of SW3
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(208.4824 mm, 115.5933 mm): Pad 30 [/VCAP] of MCU1 on F.Cu
+    @(208.8359 mm, 115.2397 mm): Pad 31 [GND] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(208.8359 mm, 115.2397 mm): Pad 31 [GND] of MCU1 on F.Cu
+    @(209.1895 mm, 114.8862 mm): Pad 32 [+3.3V] of MCU1 on F.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(126.8235 mm, 165.6520 mm): Pad 1 [+3.3V] of TMR49 on B.Cu
+    @(128.8650 mm, 165.5950 mm): PTH pad 1 [Net-(D49-A)] of SW49
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(209.1895 mm, 112.1638 mm): Pad 33 [/C6] of MCU1 on F.Cu
+    @(208.8359 mm, 111.8103 mm): Pad 34 [/C7] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(208.8359 mm, 111.8103 mm): Pad 34 [/C7] of MCU1 on F.Cu
+    @(208.4824 mm, 111.4567 mm): Pad 35 [/C8] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(208.4824 mm, 111.4567 mm): Pad 35 [/C8] of MCU1 on F.Cu
+    @(208.1288 mm, 111.1032 mm): Pad 36 [/C9] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(208.1288 mm, 111.1032 mm): Pad 36 [/C9] of MCU1 on F.Cu
+    @(207.7753 mm, 110.7496 mm): Pad 37 [/C10] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(207.7753 mm, 110.7496 mm): Pad 37 [/C10] of MCU1 on F.Cu
+    @(207.4217 mm, 110.3961 mm): Pad 38 [/C11] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(207.4217 mm, 110.3961 mm): Pad 38 [/C11] of MCU1 on F.Cu
+    @(207.0682 mm, 110.0425 mm): Pad 39 [/DBG_LED_A] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(207.0682 mm, 110.0425 mm): Pad 39 [/DBG_LED_A] of MCU1 on F.Cu
+    @(206.7146 mm, 109.6889 mm): Pad 40 [Net-(MCU1-PC9)] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(206.7146 mm, 109.6889 mm): Pad 40 [Net-(MCU1-PC9)] of MCU1 on F.Cu
+    @(206.3611 mm, 109.3354 mm): Pad 41 [Net-(MCU1-PA8)] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(206.3611 mm, 109.3354 mm): Pad 41 [Net-(MCU1-PA8)] of MCU1 on F.Cu
+    @(206.0075 mm, 108.9818 mm): Pad 42 [/UART_TX] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(206.0075 mm, 108.9818 mm): Pad 42 [/UART_TX] of MCU1 on F.Cu
+    @(205.6539 mm, 108.6283 mm): Pad 43 [/UART_RX] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(205.6539 mm, 108.6283 mm): Pad 43 [/UART_RX] of MCU1 on F.Cu
+    @(205.3004 mm, 108.2747 mm): Pad 44 [/USB_D-] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(205.3004 mm, 108.2747 mm): Pad 44 [/USB_D-] of MCU1 on F.Cu
+    @(204.9468 mm, 107.9212 mm): Pad 45 [/USB_D+] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(204.9468 mm, 107.9212 mm): Pad 45 [/USB_D+] of MCU1 on F.Cu
+    @(204.5933 mm, 107.5676 mm): Pad 46 [/SWDIO] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(204.5933 mm, 107.5676 mm): Pad 46 [/SWDIO] of MCU1 on F.Cu
+    @(204.2397 mm, 107.2141 mm): Pad 47 [GND] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(204.2397 mm, 107.2141 mm): Pad 47 [GND] of MCU1 on F.Cu
+    @(203.8862 mm, 106.8605 mm): Pad 48 [+3.3V] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(201.1638 mm, 106.8605 mm): Pad 49 [/SWCLK] of MCU1 on F.Cu
+    @(200.8103 mm, 107.2141 mm): Pad 50 [/RGB_I] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(200.8103 mm, 107.2141 mm): Pad 50 [/RGB_I] of MCU1 on F.Cu
+    @(200.4567 mm, 107.5676 mm): Pad 51 [/SPI_SCK] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(200.4567 mm, 107.5676 mm): Pad 51 [/SPI_SCK] of MCU1 on F.Cu
+    @(200.1032 mm, 107.9212 mm): Pad 52 [/SPI_MISO] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(200.1032 mm, 107.9212 mm): Pad 52 [/SPI_MISO] of MCU1 on F.Cu
+    @(199.7496 mm, 108.2747 mm): Pad 53 [/SPI_MOSI] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(199.7496 mm, 108.2747 mm): Pad 53 [/SPI_MOSI] of MCU1 on F.Cu
+    @(199.3961 mm, 108.6283 mm): Pad 54 [/PD2] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(199.3961 mm, 108.6283 mm): Pad 54 [/PD2] of MCU1 on F.Cu
+    @(199.0425 mm, 108.9818 mm): Pad 55 [/SWO] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(199.0425 mm, 108.9818 mm): Pad 55 [/SWO] of MCU1 on F.Cu
+    @(198.6889 mm, 109.3354 mm): Pad 56 [/C0] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(198.6889 mm, 109.3354 mm): Pad 56 [/C0] of MCU1 on F.Cu
+    @(198.3354 mm, 109.6889 mm): Pad 57 [/C1] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(198.3354 mm, 109.6889 mm): Pad 57 [/C1] of MCU1 on F.Cu
+    @(197.9818 mm, 110.0425 mm): Pad 58 [/C2] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(197.9818 mm, 110.0425 mm): Pad 58 [/C2] of MCU1 on F.Cu
+    @(197.6283 mm, 110.3961 mm): Pad 59 [/C3] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(197.6283 mm, 110.3961 mm): Pad 59 [/C3] of MCU1 on F.Cu
+    @(197.2747 mm, 110.7496 mm): Pad 60 [/BOOT0] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(197.2747 mm, 110.7496 mm): Pad 60 [/BOOT0] of MCU1 on F.Cu
+    @(196.9212 mm, 111.1032 mm): Pad 61 [/C4] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(196.9212 mm, 111.1032 mm): Pad 61 [/C4] of MCU1 on F.Cu
+    @(196.5676 mm, 111.4567 mm): Pad 62 [/C5] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(196.5676 mm, 111.4567 mm): Pad 62 [/C5] of MCU1 on F.Cu
+    @(196.2141 mm, 111.8103 mm): Pad 63 [GND] of MCU1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(196.2141 mm, 111.8103 mm): Pad 63 [GND] of MCU1 on F.Cu
+    @(195.8605 mm, 112.1638 mm): Pad 64 [+3.3V] of MCU1 on F.Cu
+[diff_pair_gap_out_of_range]: Differential pair gap out of range (netclass 'Default' (diff pair) minimum gap 0,1500 mm; actual 0,1270 mm)
+    Rule: netclass 'Default' (diff pair); error
+    @(206.0849 mm, 100.8317 mm): Track [/USB_D+] on F.Cu, length 6.4346 mm
+    @(203.4150 mm, 97.5578 mm): Track [/USB_D-] on F.Cu, length 4.3797 mm
+[diff_pair_gap_out_of_range]: Differential pair gap out of range (netclass 'Default' (diff pair) minimum gap 0,1500 mm; actual 0,1270 mm)
+    Rule: netclass 'Default' (diff pair); error
+    @(206.0849 mm, 106.7831 mm): Track [/USB_D+] on F.Cu, length 5.9514 mm
+    @(206.5119 mm, 100.6548 mm): Track [/USB_D-] on F.Cu, length 6.4084 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(230.8250 mm, 161.0980 mm): Track [Net-(A7-A1)] on B.Cu, length 0.2730 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(175.6227 mm, 85.0750 mm): Track [/C1] on F.Cu, length 3.3477 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(175.7996 mm, 84.6480 mm): Track [/C0] on F.Cu, length 4.2546 mm
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(232.7850 mm, 106.5950 mm): Via [+5V] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(237.5350 mm, 102.4150 mm): Via [+5V] on F.Cu - B.Cu
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(260.8250 mm, 102.4520 mm): Track [+5V] on B.Cu, length 12.2500 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(255.3250 mm, 159.0020 mm): Track [+5V] on B.Cu, length 6.8000 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(260.7750 mm, 140.6020 mm): Track [+5V] on B.Cu, length 12.2000 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(175.4459 mm, 85.5020 mm): Track [/C2] on F.Cu, length 1.7109 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(174.4589 mm, 123.6499 mm): Track [/S1] on B.Cu, length 0.0029 mm
+[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0,1500 mm; actual 0,0706 mm) (In2.Cu)
+    Rule: board setup constraints; warning
+    @(198.5182 mm, 90.9752 mm): Via [GND] on F.Cu - B.Cu
+    @(58.1250 mm, 82.5750 mm): Zone 'GND' [GND] on In2.Cu, priority 0
+[holes_co_located]: Drilled holes co-located
+    Local override; warning
+    @(83.7610 mm, 126.1520 mm): Via [GND] on F.Cu - B.Cu
+    @(83.7610 mm, 126.1520 mm): Via [GND] on F.Cu - B.Cu
+[holes_co_located]: Drilled holes co-located
+    Local override; warning
+    @(121.8610 mm, 126.1520 mm): Via [GND] on F.Cu - B.Cu
+    @(121.8610 mm, 126.1520 mm): Via [GND] on F.Cu - B.Cu
+[lib_footprint_mismatch]: Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'
+    Local override; warning
+    @(217.9250 mm, 111.5750 mm): Footprint RBOOT2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(195.5176 mm, 114.6493 mm): Polygon of MCU1 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(186.6950 mm, 87.6150 mm): Polygon of B1 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(203.9950 mm, 92.4250 mm): Polygon of E1 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(212.2286 mm, 115.2044 mm): Reference field of CDD3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(186.8114 mm, 87.2675 mm): Segment of RFB2 on F.Silkscreen
+    @(186.6950 mm, 87.6150 mm): Polygon of B1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(206.1262 mm, 121.6039 mm): Segment of CDD4 on F.Silkscreen
+    @(205.4560 mm, 121.7650 mm): Pad 2 [GND] of CDD4 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(206.1262 mm, 121.6039 mm): Segment of CDD4 on F.Silkscreen
+    @(206.1348 mm, 121.0862 mm): Pad 1 [+3.3V] of CDD4 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(205.6171 mm, 121.0948 mm): Segment of CDD4 on F.Silkscreen
+    @(205.4560 mm, 121.7650 mm): Pad 2 [GND] of CDD4 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(205.6171 mm, 121.0948 mm): Segment of CDD4 on F.Silkscreen
+    @(206.1348 mm, 121.0862 mm): Pad 1 [+3.3V] of CDD4 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(201.1408 mm, 151.7330 mm): Segment of COLED1 on F.Silkscreen
+    @(201.5130 mm, 151.3730 mm): Pad 1 [+3.3V] of COLED1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(201.1408 mm, 151.7330 mm): Segment of COLED1 on F.Silkscreen
+    @(200.5530 mm, 151.3730 mm): Pad 2 [GND] of COLED1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(201.1408 mm, 151.0130 mm): Segment of COLED1 on F.Silkscreen
+    @(200.5530 mm, 151.3730 mm): Pad 2 [GND] of COLED1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(201.1408 mm, 151.0130 mm): Segment of COLED1 on F.Silkscreen
+    @(201.5130 mm, 151.3730 mm): Pad 1 [+3.3V] of COLED1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(202.9064 mm, 151.7530 mm): Segment of RI2C1 on F.Silkscreen
+    @(203.5700 mm, 151.3730 mm): Pad 2 [/I2C_SCL] of RI2C1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(202.9064 mm, 151.7530 mm): Segment of RI2C1 on F.Silkscreen
+    @(202.5500 mm, 151.3730 mm): Pad 1 [+3.3V] of RI2C1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(202.9064 mm, 150.9930 mm): Segment of RI2C1 on F.Silkscreen
+    @(203.5700 mm, 151.3730 mm): Pad 2 [/I2C_SCL] of RI2C1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(202.9064 mm, 150.9930 mm): Segment of RI2C1 on F.Silkscreen
+    @(202.5500 mm, 151.3730 mm): Pad 1 [+3.3V] of RI2C1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(205.1800 mm, 151.0266 mm): Segment of RI2C4 on F.Silkscreen
+    @(205.5600 mm, 150.3630 mm): Pad 2 [Net-(MCU1-PC9)] of RI2C4 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(205.1800 mm, 151.0266 mm): Segment of RI2C4 on F.Silkscreen
+    @(205.5600 mm, 151.3830 mm): Pad 1 [/I2C_SDA] of RI2C4 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(204.1800 mm, 150.7194 mm): Segment of RI2C2 on F.Silkscreen
+    @(204.5600 mm, 150.3630 mm): Pad 1 [Net-(MCU1-PA8)] of RI2C2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(204.1800 mm, 150.7194 mm): Segment of RI2C2 on F.Silkscreen
+    @(204.5600 mm, 151.3830 mm): Pad 2 [/I2C_SCL] of RI2C2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(204.9400 mm, 150.7194 mm): Segment of RI2C2 on F.Silkscreen
+    @(204.5600 mm, 150.3630 mm): Pad 1 [Net-(MCU1-PA8)] of RI2C2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(204.9400 mm, 150.7194 mm): Segment of RI2C2 on F.Silkscreen
+    @(204.5600 mm, 151.3830 mm): Pad 2 [/I2C_SCL] of RI2C2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(205.9400 mm, 151.0266 mm): Segment of RI2C4 on F.Silkscreen
+    @(205.5600 mm, 150.3630 mm): Pad 2 [Net-(MCU1-PC9)] of RI2C4 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(205.9400 mm, 151.0266 mm): Segment of RI2C4 on F.Silkscreen
+    @(205.5600 mm, 151.3830 mm): Pad 1 [/I2C_SDA] of RI2C4 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(206.9064 mm, 150.9930 mm): Segment of RI2C3 on F.Silkscreen
+    @(207.5700 mm, 151.3730 mm): Pad 2 [+3.3V] of RI2C3 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(206.9064 mm, 150.9930 mm): Segment of RI2C3 on F.Silkscreen
+    @(206.5500 mm, 151.3730 mm): Pad 1 [/I2C_SDA] of RI2C3 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(206.9064 mm, 151.7530 mm): Segment of RI2C3 on F.Silkscreen
+    @(207.5700 mm, 151.3730 mm): Pad 2 [+3.3V] of RI2C3 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(206.9064 mm, 151.7530 mm): Segment of RI2C3 on F.Silkscreen
+    @(206.5500 mm, 151.3730 mm): Pad 1 [/I2C_SDA] of RI2C3 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(199.7350 mm, 159.4286 mm): Segment of RENC5 on F.Silkscreen
+    @(200.1150 mm, 159.7850 mm): Pad 1 [Net-(ENC1-PadB)] of RENC5 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(199.7350 mm, 159.4286 mm): Segment of RENC5 on F.Silkscreen
+    @(200.1150 mm, 158.7650 mm): Pad 2 [/ENC_A] of RENC5 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(200.4950 mm, 159.4286 mm): Segment of RENC5 on F.Silkscreen
+    @(200.1150 mm, 158.7650 mm): Pad 2 [/ENC_A] of RENC5 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(200.4950 mm, 159.4286 mm): Segment of RENC5 on F.Silkscreen
+    @(200.1150 mm, 159.7850 mm): Pad 1 [Net-(ENC1-PadB)] of RENC5 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(204.7450 mm, 159.4186 mm): Segment of RENC6 on F.Silkscreen
+    @(205.1250 mm, 159.7750 mm): Pad 1 [Net-(ENC1-PadA)] of RENC6 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(204.7450 mm, 159.4186 mm): Segment of RENC6 on F.Silkscreen
+    @(205.1250 mm, 158.7550 mm): Pad 2 [/ENC_B] of RENC6 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(205.5050 mm, 159.4186 mm): Segment of RENC6 on F.Silkscreen
+    @(205.1250 mm, 159.7750 mm): Pad 1 [Net-(ENC1-PadA)] of RENC6 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(205.5050 mm, 159.4186 mm): Segment of RENC6 on F.Silkscreen
+    @(205.1250 mm, 158.7550 mm): Pad 2 [/ENC_B] of RENC6 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1401 mm)
+    Rule: Pad to Silkscreen; warning
+    @(193.4750 mm, 115.5750 mm): Reference field of CDD5
+    @(194.2856 mm, 114.9144 mm): Pad 2 [GND] of CDD5 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(194.9558 mm, 114.7533 mm): Segment of CDD5 on F.Silkscreen
+    @(194.9644 mm, 114.2356 mm): Pad 1 [+3.3V] of CDD5 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(194.9558 mm, 114.7533 mm): Segment of CDD5 on F.Silkscreen
+    @(194.2856 mm, 114.9144 mm): Pad 2 [GND] of CDD5 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(194.4467 mm, 114.2442 mm): Segment of CDD5 on F.Silkscreen
+    @(194.9644 mm, 114.2356 mm): Pad 1 [+3.3V] of CDD5 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(194.4467 mm, 114.2442 mm): Segment of CDD5 on F.Silkscreen
+    @(194.2856 mm, 114.9144 mm): Pad 2 [GND] of CDD5 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,0437 mm)
+    Rule: Pad to Silkscreen; warning
+    @(195.5176 mm, 114.6493 mm): Polygon of MCU1 on F.Silkscreen
+    @(194.9644 mm, 114.2356 mm): Pad 1 [+3.3V] of CDD5 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(193.0064 mm, 118.8645 mm): Segment of CX1 on F.Silkscreen
+    @(192.9978 mm, 118.3468 mm): Pad 1 [/HSE_IN] of CX1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(193.0064 mm, 118.8645 mm): Segment of CX1 on F.Silkscreen
+    @(193.6766 mm, 119.0256 mm): Pad 2 [GND] of CX1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(193.5155 mm, 118.3554 mm): Segment of CX1 on F.Silkscreen
+    @(193.6766 mm, 119.0256 mm): Pad 2 [GND] of CX1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(193.5155 mm, 118.3554 mm): Segment of CX1 on F.Silkscreen
+    @(192.9978 mm, 118.3468 mm): Pad 1 [/HSE_IN] of CX1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(194.5997 mm, 120.4578 mm): Segment of CX2 on F.Silkscreen
+    @(195.1174 mm, 120.4664 mm): Pad 1 [/HSE_OUT] of CX2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(194.5997 mm, 120.4578 mm): Segment of CX2 on F.Silkscreen
+    @(194.4386 mm, 119.7876 mm): Pad 2 [GND] of CX2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(195.1088 mm, 119.9487 mm): Segment of CX2 on F.Silkscreen
+    @(195.1174 mm, 120.4664 mm): Pad 1 [/HSE_OUT] of CX2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(195.1088 mm, 119.9487 mm): Segment of CX2 on F.Silkscreen
+    @(194.4386 mm, 119.7876 mm): Pad 2 [GND] of CX2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(198.1467 mm, 120.6058 mm): Segment of CA1 on F.Silkscreen
+    @(198.6644 mm, 120.6144 mm): Pad 1 [+3.3VA] of CA1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(198.1467 mm, 120.6058 mm): Segment of CA1 on F.Silkscreen
+    @(197.9856 mm, 119.9356 mm): Pad 2 [GND] of CA1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(198.6558 mm, 120.0967 mm): Segment of CA1 on F.Silkscreen
+    @(197.9856 mm, 119.9356 mm): Pad 2 [GND] of CA1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(198.6558 mm, 120.0967 mm): Segment of CA1 on F.Silkscreen
+    @(198.6644 mm, 120.6144 mm): Pad 1 [+3.3VA] of CA1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(218.0450 mm, 110.1286 mm): Segment of RBOOT1 on F.Silkscreen
+    @(218.4250 mm, 110.4850 mm): Pad 1 [/BOOT0] of RBOOT1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(218.0450 mm, 110.1286 mm): Segment of RBOOT1 on F.Silkscreen
+    @(218.4250 mm, 109.4650 mm): Pad 2 [GND] of RBOOT1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(218.8050 mm, 110.1286 mm): Segment of RBOOT1 on F.Silkscreen
+    @(218.4250 mm, 110.4850 mm): Pad 1 [/BOOT0] of RBOOT1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(218.8050 mm, 110.1286 mm): Segment of RBOOT1 on F.Silkscreen
+    @(218.4250 mm, 109.4650 mm): Pad 2 [GND] of RBOOT1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(217.6850 mm, 109.8672 mm): Segment of CBOOT1 on F.Silkscreen
+    @(217.3250 mm, 109.4950 mm): Pad 1 [GND] of CBOOT1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(217.6850 mm, 109.8672 mm): Segment of CBOOT1 on F.Silkscreen
+    @(217.3250 mm, 110.4550 mm): Pad 2 [/BOOT0] of CBOOT1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(216.9650 mm, 109.8672 mm): Segment of CBOOT1 on F.Silkscreen
+    @(217.3250 mm, 109.4950 mm): Pad 1 [GND] of CBOOT1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(216.9650 mm, 109.8672 mm): Segment of CBOOT1 on F.Silkscreen
+    @(217.3250 mm, 110.4550 mm): Pad 2 [/BOOT0] of CBOOT1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(218.0786 mm, 111.9550 mm): Segment of RBOOT2 on F.Silkscreen
+    @(217.4150 mm, 111.5750 mm): Pad 2 [/BOOT0] of RBOOT2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(218.0786 mm, 111.9550 mm): Segment of RBOOT2 on F.Silkscreen
+    @(218.4350 mm, 111.5750 mm): Pad 1 [Net-(RBOOT2-Pad1)] of RBOOT2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(218.0786 mm, 111.1950 mm): Segment of RBOOT2 on F.Silkscreen
+    @(217.4150 mm, 111.5750 mm): Pad 2 [/BOOT0] of RBOOT2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(218.0786 mm, 111.1950 mm): Segment of RBOOT2 on F.Silkscreen
+    @(218.4350 mm, 111.5750 mm): Pad 1 [Net-(RBOOT2-Pad1)] of RBOOT2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(210.5467 mm, 115.9442 mm): Segment of CDD3 on F.Silkscreen
+    @(210.3856 mm, 116.6144 mm): Pad 2 [GND] of CDD3 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(210.5467 mm, 115.9442 mm): Segment of CDD3 on F.Silkscreen
+    @(211.0644 mm, 115.9356 mm): Pad 1 [+3.3V] of CDD3 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(211.0558 mm, 116.4533 mm): Segment of CDD3 on F.Silkscreen
+    @(210.3856 mm, 116.6144 mm): Pad 2 [GND] of CDD3 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(211.0558 mm, 116.4533 mm): Segment of CDD3 on F.Silkscreen
+    @(211.0644 mm, 115.9356 mm): Pad 1 [+3.3V] of CDD3 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1356 mm)
+    Rule: Pad to Silkscreen; warning
+    @(212.2286 mm, 115.2044 mm): Reference field of CDD3
+    @(212.2730 mm, 116.7270 mm): Pad 2 [GND] of CAP1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(194.0246 mm, 110.7193 mm): Segment of CDD6 on F.Silkscreen
+    @(194.0160 mm, 111.2370 mm): Pad 1 [+3.3V] of CDD6 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(194.0246 mm, 110.7193 mm): Segment of CDD6 on F.Silkscreen
+    @(194.6948 mm, 110.5582 mm): Pad 2 [GND] of CDD6 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(194.5337 mm, 111.2284 mm): Segment of CDD6 on F.Silkscreen
+    @(194.0160 mm, 111.2370 mm): Pad 1 [+3.3V] of CDD6 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(194.5337 mm, 111.2284 mm): Segment of CDD6 on F.Silkscreen
+    @(194.6948 mm, 110.5582 mm): Pad 2 [GND] of CDD6 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(205.2849 mm, 104.9788 mm): Segment of CDD2 on F.Silkscreen
+    @(204.7672 mm, 104.9702 mm): Pad 1 [+3.3V] of CDD2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(205.2849 mm, 104.9788 mm): Segment of CDD2 on F.Silkscreen
+    @(205.4460 mm, 105.6490 mm): Pad 2 [GND] of CDD2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(204.7758 mm, 105.4879 mm): Segment of CDD2 on F.Silkscreen
+    @(204.7672 mm, 104.9702 mm): Pad 1 [+3.3V] of CDD2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(204.7758 mm, 105.4879 mm): Segment of CDD2 on F.Silkscreen
+    @(205.4460 mm, 105.6490 mm): Pad 2 [GND] of CDD2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(218.9686 mm, 95.2950 mm): Segment of RDBG2 on F.Silkscreen
+    @(219.3250 mm, 95.6750 mm): Pad 1 [Net-(RDBG1-Pad2)] of RDBG2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(218.9686 mm, 95.2950 mm): Segment of RDBG2 on F.Silkscreen
+    @(218.3050 mm, 95.6750 mm): Pad 2 [/DBG_LED_K] of RDBG2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(218.9686 mm, 96.0550 mm): Segment of RDBG2 on F.Silkscreen
+    @(219.3250 mm, 95.6750 mm): Pad 1 [Net-(RDBG1-Pad2)] of RDBG2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(218.9686 mm, 96.0550 mm): Segment of RDBG2 on F.Silkscreen
+    @(218.3050 mm, 95.6750 mm): Pad 2 [/DBG_LED_K] of RDBG2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(204.2750 mm, 93.0814 mm): Segment of R1 on F.Silkscreen
+    @(204.6550 mm, 92.7250 mm): Pad 1 [/CC1] of R1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(204.2750 mm, 93.0814 mm): Segment of R1 on F.Silkscreen
+    @(204.6550 mm, 93.7450 mm): Pad 2 [GND] of R1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(205.0350 mm, 93.0814 mm): Segment of R1 on F.Silkscreen
+    @(204.6550 mm, 92.7250 mm): Pad 1 [/CC1] of R1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(205.0350 mm, 93.0814 mm): Segment of R1 on F.Silkscreen
+    @(204.6550 mm, 93.7450 mm): Pad 2 [GND] of R1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1450 mm)
+    Rule: Pad to Silkscreen; warning
+    @(203.9950 mm, 92.4250 mm): Polygon of E1 on F.Silkscreen
+    @(204.6550 mm, 92.7250 mm): Pad 1 [/CC1] of R1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(218.6614 mm, 96.2950 mm): Segment of RDBG1 on F.Silkscreen
+    @(218.3050 mm, 96.6750 mm): Pad 1 [GND] of RDBG1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(218.6614 mm, 96.2950 mm): Segment of RDBG1 on F.Silkscreen
+    @(219.3250 mm, 96.6750 mm): Pad 2 [Net-(RDBG1-Pad2)] of RDBG1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(218.6614 mm, 97.0550 mm): Segment of RDBG1 on F.Silkscreen
+    @(219.3250 mm, 96.6750 mm): Pad 2 [Net-(RDBG1-Pad2)] of RDBG1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(218.6614 mm, 97.0550 mm): Segment of RDBG1 on F.Silkscreen
+    @(218.3050 mm, 96.6750 mm): Pad 1 [GND] of RDBG1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1200 mm)
+    Rule: Pad to Silkscreen; warning
+    @(220.6250 mm, 92.3750 mm): Arc of LED1 on F.Silkscreen
+    @(220.6250 mm, 91.1050 mm): PTH pad 1 [/DBG_LED_K] of LED1
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1200 mm)
+    Rule: Pad to Silkscreen; warning
+    @(220.6250 mm, 92.3750 mm): Arc of LED1 on F.Silkscreen
+    @(220.6250 mm, 91.1050 mm): PTH pad 1 [/DBG_LED_K] of LED1
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1200 mm)
+    Rule: Pad to Silkscreen; warning
+    @(219.5450 mm, 90.3150 mm): Segment of LED1 on F.Silkscreen
+    @(220.6250 mm, 91.1050 mm): PTH pad 1 [/DBG_LED_K] of LED1
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1200 mm)
+    Rule: Pad to Silkscreen; warning
+    @(222.0240 mm, 90.3150 mm): Segment of LED1 on F.Silkscreen
+    @(220.6250 mm, 91.1050 mm): PTH pad 1 [/DBG_LED_K] of LED1
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(199.9050 mm, 93.0914 mm): Segment of R2 on F.Silkscreen
+    @(200.2850 mm, 92.7350 mm): Pad 1 [/CC2] of R2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(199.9050 mm, 93.0914 mm): Segment of R2 on F.Silkscreen
+    @(200.2850 mm, 93.7550 mm): Pad 2 [GND] of R2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(200.6650 mm, 93.0914 mm): Segment of R2 on F.Silkscreen
+    @(200.2850 mm, 92.7350 mm): Pad 1 [/CC2] of R2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(200.6650 mm, 93.0914 mm): Segment of R2 on F.Silkscreen
+    @(200.2850 mm, 93.7550 mm): Pad 2 [GND] of R2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(188.9450 mm, 86.5311 mm): Segment of RFB4 on F.Silkscreen
+    @(188.5650 mm, 85.8675 mm): Pad 2 [GND] of RFB4 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(188.9450 mm, 86.5311 mm): Segment of RFB4 on F.Silkscreen
+    @(188.5650 mm, 86.8875 mm): Pad 1 [/SMPS_FB] of RFB4 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(188.9186 mm, 91.0075 mm): Segment of RFB1 on F.Silkscreen
+    @(189.2750 mm, 91.3875 mm): Pad 1 [+5V] of RFB1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(188.9186 mm, 91.0075 mm): Segment of RFB1 on F.Silkscreen
+    @(188.2550 mm, 91.3875 mm): Pad 2 [/A66] of RFB1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(188.9186 mm, 91.7675 mm): Segment of RFB1 on F.Silkscreen
+    @(189.2750 mm, 91.3875 mm): Pad 1 [+5V] of RFB1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(188.9186 mm, 91.7675 mm): Segment of RFB1 on F.Silkscreen
+    @(188.2550 mm, 91.3875 mm): Pad 2 [/A66] of RFB1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(205.7886 mm, 161.1550 mm): Segment of RENC3 on F.Silkscreen
+    @(205.1250 mm, 160.7750 mm): Pad 2 [Net-(ENC1-PadA)] of RENC3 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(205.7886 mm, 161.1550 mm): Segment of RENC3 on F.Silkscreen
+    @(206.1450 mm, 160.7750 mm): Pad 1 [+3.3V] of RENC3 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(205.7886 mm, 160.3950 mm): Segment of RENC3 on F.Silkscreen
+    @(205.1250 mm, 160.7750 mm): Pad 2 [Net-(ENC1-PadA)] of RENC3 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(205.7886 mm, 160.3950 mm): Segment of RENC3 on F.Silkscreen
+    @(206.1450 mm, 160.7750 mm): Pad 1 [+3.3V] of RENC3 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(199.4614 mm, 160.3950 mm): Segment of RENC2 on F.Silkscreen
+    @(199.1050 mm, 160.7750 mm): Pad 1 [+3.3V] of RENC2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(199.4614 mm, 160.3950 mm): Segment of RENC2 on F.Silkscreen
+    @(200.1250 mm, 160.7750 mm): Pad 2 [Net-(ENC1-PadB)] of RENC2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(199.4614 mm, 161.1550 mm): Segment of RENC2 on F.Silkscreen
+    @(199.1050 mm, 160.7750 mm): Pad 1 [+3.3V] of RENC2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(199.4614 mm, 161.1550 mm): Segment of RENC2 on F.Silkscreen
+    @(200.1250 mm, 160.7750 mm): Pad 2 [Net-(ENC1-PadB)] of RENC2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(209.9450 mm, 178.0386 mm): Segment of RENC1 on F.Silkscreen
+    @(210.3250 mm, 178.3950 mm): Pad 1 [+3.3V] of RENC1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(209.9450 mm, 178.0386 mm): Segment of RENC1 on F.Silkscreen
+    @(210.3250 mm, 177.3750 mm): Pad 2 [Net-(ENC1-PadS2)] of RENC1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(210.7050 mm, 178.0386 mm): Segment of RENC1 on F.Silkscreen
+    @(210.3250 mm, 178.3950 mm): Pad 1 [+3.3V] of RENC1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(210.7050 mm, 178.0386 mm): Segment of RENC1 on F.Silkscreen
+    @(210.3250 mm, 177.3750 mm): Pad 2 [Net-(ENC1-PadS2)] of RENC1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(210.7050 mm, 176.0186 mm): Segment of RENC4 on F.Silkscreen
+    @(210.3250 mm, 175.3550 mm): Pad 2 [/ENC_P] of RENC4 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(210.7050 mm, 176.0186 mm): Segment of RENC4 on F.Silkscreen
+    @(210.3250 mm, 176.3750 mm): Pad 1 [Net-(ENC1-PadS2)] of RENC4 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(209.9450 mm, 176.0186 mm): Segment of RENC4 on F.Silkscreen
+    @(210.3250 mm, 175.3550 mm): Pad 2 [/ENC_P] of RENC4 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(209.9450 mm, 176.0186 mm): Segment of RENC4 on F.Silkscreen
+    @(210.3250 mm, 176.3750 mm): Pad 1 [Net-(ENC1-PadS2)] of RENC4 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(186.9086 mm, 91.0075 mm): Segment of RFB3 on F.Silkscreen
+    @(187.2650 mm, 91.3875 mm): Pad 1 [/A66] of RFB3 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(186.9086 mm, 91.0075 mm): Segment of RFB3 on F.Silkscreen
+    @(186.2450 mm, 91.3875 mm): Pad 2 [GND] of RFB3 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(186.9086 mm, 91.7675 mm): Segment of RFB3 on F.Silkscreen
+    @(187.2650 mm, 91.3875 mm): Pad 1 [/A66] of RFB3 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(186.9086 mm, 91.7675 mm): Segment of RFB3 on F.Silkscreen
+    @(186.2450 mm, 91.3875 mm): Pad 2 [GND] of RFB3 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,0775 mm)
+    Rule: Pad to Silkscreen; warning
+    @(186.6950 mm, 87.6150 mm): Polygon of B1 on F.Silkscreen
+    @(186.4550 mm, 86.8875 mm): Pad 1 [+3.3V] of RFB2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(188.1850 mm, 86.5311 mm): Segment of RFB4 on F.Silkscreen
+    @(188.5650 mm, 85.8675 mm): Pad 2 [GND] of RFB4 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(188.1850 mm, 86.5311 mm): Segment of RFB4 on F.Silkscreen
+    @(188.5650 mm, 86.8875 mm): Pad 1 [/SMPS_FB] of RFB4 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(186.8114 mm, 86.5075 mm): Segment of RFB2 on F.Silkscreen
+    @(186.4550 mm, 86.8875 mm): Pad 1 [+3.3V] of RFB2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(186.8114 mm, 86.5075 mm): Segment of RFB2 on F.Silkscreen
+    @(187.4750 mm, 86.8875 mm): Pad 2 [/SMPS_FB] of RFB2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(186.8114 mm, 87.2675 mm): Segment of RFB2 on F.Silkscreen
+    @(186.4550 mm, 86.8875 mm): Pad 1 [+3.3V] of RFB2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(186.8114 mm, 87.2675 mm): Segment of RFB2 on F.Silkscreen
+    @(187.4750 mm, 86.8875 mm): Pad 2 [/SMPS_FB] of RFB2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(186.8772 mm, 86.2075 mm): Segment of CFB1 on F.Silkscreen
+    @(187.4650 mm, 85.8475 mm): Pad 2 [/SMPS_FB] of CFB1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(186.8772 mm, 86.2075 mm): Segment of CFB1 on F.Silkscreen
+    @(186.5050 mm, 85.8475 mm): Pad 1 [+3.3V] of CFB1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(186.8772 mm, 85.4875 mm): Segment of CFB1 on F.Silkscreen
+    @(186.5050 mm, 85.8475 mm): Pad 1 [+3.3V] of CFB1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(186.8772 mm, 85.4875 mm): Segment of CFB1 on F.Silkscreen
+    @(187.4650 mm, 85.8475 mm): Pad 2 [/SMPS_FB] of CFB1 on F.Cu
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(127.1360 mm, 146.0420 mm): Polygon of TMR40 on B.Silkscreen
+    @(125.6860 mm, 145.1520 mm): Reference field of TMR40
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(108.0860 mm, 126.9920 mm): Polygon of TMR27 on B.Silkscreen
+    @(106.6360 mm, 126.1020 mm): Reference field of TMR27
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(125.6860 mm, 126.1020 mm): Reference field of TMR28
+    @(127.1360 mm, 126.9920 mm): Polygon of TMR28 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(106.6360 mm, 145.1520 mm): Reference field of TMR39
+    @(108.0860 mm, 146.0420 mm): Polygon of TMR39 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(260.4860 mm, 107.9420 mm): Polygon of TMR20 on B.Silkscreen
+    @(259.0360 mm, 107.0520 mm): Reference field of TMR20
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(259.0360 mm, 126.1020 mm): Reference field of TMR32
+    @(260.4860 mm, 126.9920 mm): Polygon of TMR32 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(241.4360 mm, 107.9420 mm): Polygon of TMR19 on B.Silkscreen
+    @(239.9860 mm, 107.0520 mm): Reference field of TMR19
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(239.9860 mm, 88.0020 mm): Reference field of TMR7
+    @(241.4360 mm, 88.8920 mm): Polygon of TMR7 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(241.4360 mm, 126.9920 mm): Polygon of TMR31 on B.Silkscreen
+    @(239.9860 mm, 126.1020 mm): Reference field of TMR31
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(260.4860 mm, 88.8920 mm): Polygon of TMR8 on B.Silkscreen
+    @(259.0360 mm, 88.0020 mm): Reference field of TMR8
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(336.6860 mm, 146.0420 mm): Polygon of TMR48 on B.Silkscreen
+    @(335.2360 mm, 145.1520 mm): Reference field of TMR48
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(297.1360 mm, 145.1520 mm): Reference field of TMR46
+    @(298.5860 mm, 146.0420 mm): Polygon of TMR46 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(317.6360 mm, 146.0420 mm): Polygon of TMR47 on B.Silkscreen
+    @(316.1860 mm, 145.1520 mm): Reference field of TMR47
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(144.7360 mm, 107.0520 mm): Reference field of TMR17
+    @(146.1860 mm, 107.9420 mm): Polygon of TMR17 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(163.7860 mm, 107.0520 mm): Reference field of TMR18
+    @(165.2360 mm, 107.9420 mm): Polygon of TMR18 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(163.7860 mm, 126.1020 mm): Reference field of TMR30
+    @(165.2360 mm, 126.9920 mm): Polygon of TMR30 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(127.1360 mm, 88.8920 mm): Polygon of TMR4 on B.Silkscreen
+    @(125.6860 mm, 88.0020 mm): Reference field of TMR4
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(146.1860 mm, 126.9920 mm): Polygon of TMR29 on B.Silkscreen
+    @(144.7360 mm, 126.1020 mm): Reference field of TMR29
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(127.1360 mm, 107.9420 mm): Polygon of TMR16 on B.Silkscreen
+    @(125.6860 mm, 107.0520 mm): Reference field of TMR16
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(144.7360 mm, 88.0020 mm): Reference field of TMR5
+    @(146.1860 mm, 88.8920 mm): Polygon of TMR5 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(163.7860 mm, 88.0020 mm): Reference field of TMR6
+    @(165.2360 mm, 88.8920 mm): Polygon of TMR6 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(278.0860 mm, 145.1520 mm): Reference field of TMR45
+    @(279.5360 mm, 146.0420 mm): Polygon of TMR45 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(297.1360 mm, 88.0020 mm): Reference field of TMR10
+    @(298.5860 mm, 88.8920 mm): Polygon of TMR10 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(316.1860 mm, 88.0020 mm): Reference field of TMR11
+    @(317.6360 mm, 88.8920 mm): Polygon of TMR11 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(298.5860 mm, 107.9420 mm): Polygon of TMR22 on B.Silkscreen
+    @(297.1360 mm, 107.0520 mm): Reference field of TMR22
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(278.0860 mm, 107.0520 mm): Reference field of TMR21
+    @(279.5360 mm, 107.9420 mm): Polygon of TMR21 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(278.0860 mm, 88.0020 mm): Reference field of TMR9
+    @(279.5360 mm, 88.8920 mm): Polygon of TMR9 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(278.0860 mm, 126.1020 mm): Reference field of TMR33
+    @(279.5360 mm, 126.9920 mm): Polygon of TMR33 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(297.1360 mm, 126.1020 mm): Reference field of TMR34
+    @(298.5860 mm, 126.9920 mm): Polygon of TMR34 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(336.6860 mm, 107.9420 mm): Polygon of TMR24 on B.Silkscreen
+    @(335.2360 mm, 107.0520 mm): Reference field of TMR24
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(316.1860 mm, 107.0520 mm): Reference field of TMR23
+    @(317.6360 mm, 107.9420 mm): Polygon of TMR23 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(335.2360 mm, 88.0020 mm): Reference field of TMR12
+    @(336.6860 mm, 88.8920 mm): Polygon of TMR12 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(317.6360 mm, 126.9920 mm): Polygon of TMR35 on B.Silkscreen
+    @(316.1860 mm, 126.1020 mm): Reference field of TMR35
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(336.6860 mm, 126.9920 mm): Polygon of TMR36 on B.Silkscreen
+    @(335.2360 mm, 126.1020 mm): Reference field of TMR36
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(127.1360 mm, 165.0920 mm): Polygon of TMR49 on B.Silkscreen
+    @(125.6860 mm, 164.2020 mm): Reference field of TMR49
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(146.1860 mm, 165.0920 mm): Polygon of TMR50 on B.Silkscreen
+    @(144.7360 mm, 164.2020 mm): Reference field of TMR50
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(163.7860 mm, 164.2020 mm): Reference field of TMR51
+    @(165.2360 mm, 165.0920 mm): Polygon of TMR51 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(163.7860 mm, 145.1520 mm): Reference field of TMR42
+    @(165.2360 mm, 146.0420 mm): Polygon of TMR42 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(146.1860 mm, 146.0420 mm): Polygon of TMR41 on B.Silkscreen
+    @(144.7360 mm, 145.1520 mm): Reference field of TMR41
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(259.0360 mm, 145.1520 mm): Reference field of TMR44
+    @(260.4860 mm, 146.0420 mm): Polygon of TMR44 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(260.4860 mm, 165.0920 mm): Polygon of TMR53 on B.Silkscreen
+    @(259.0360 mm, 164.2020 mm): Reference field of TMR53
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(241.4360 mm, 165.0920 mm): Polygon of TMR52 on B.Silkscreen
+    @(239.9860 mm, 164.2020 mm): Reference field of TMR52
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(241.4360 mm, 146.0420 mm): Polygon of TMR43 on B.Silkscreen
+    @(239.9860 mm, 145.1520 mm): Reference field of TMR43
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(279.5360 mm, 165.0920 mm): Polygon of TMR54 on B.Silkscreen
+    @(278.0860 mm, 164.2020 mm): Reference field of TMR54
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(68.5360 mm, 145.1520 mm): Reference field of TMR37
+    @(69.9860 mm, 146.0420 mm): Polygon of TMR37 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(69.9860 mm, 88.8920 mm): Polygon of TMR1 on B.Silkscreen
+    @(68.5360 mm, 88.0020 mm): Reference field of TMR1
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(89.0360 mm, 88.8920 mm): Polygon of TMR2 on B.Silkscreen
+    @(87.5860 mm, 88.0020 mm): Reference field of TMR2
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(68.5360 mm, 107.0520 mm): Reference field of TMR13
+    @(69.9860 mm, 107.9420 mm): Polygon of TMR13 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(87.5860 mm, 126.1020 mm): Reference field of TMR26
+    @(89.0360 mm, 126.9920 mm): Polygon of TMR26 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(87.5860 mm, 145.1520 mm): Reference field of TMR38
+    @(89.0360 mm, 146.0420 mm): Polygon of TMR38 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(87.5860 mm, 107.0520 mm): Reference field of TMR14
+    @(89.0360 mm, 107.9420 mm): Polygon of TMR14 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(69.9860 mm, 126.9920 mm): Polygon of TMR25 on B.Silkscreen
+    @(68.5360 mm, 126.1020 mm): Reference field of TMR25
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(106.6360 mm, 88.0020 mm): Reference field of TMR3
+    @(108.0860 mm, 88.8920 mm): Polygon of TMR3 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(108.0860 mm, 107.9420 mm): Polygon of TMR15 on B.Silkscreen
+    @(106.6360 mm, 107.0520 mm): Reference field of TMR15
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(182.0982 mm, 113.8330 mm): Segment of CRST1 on B.Silkscreen
+    @(181.7260 mm, 113.4730 mm): Pad 1 [GND] of CRST1 on B.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(182.0982 mm, 113.8330 mm): Segment of CRST1 on B.Silkscreen
+    @(182.6860 mm, 113.4730 mm): Pad 2 [/NRST] of CRST1 on B.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(182.0982 mm, 113.1130 mm): Segment of CRST1 on B.Silkscreen
+    @(181.7260 mm, 113.4730 mm): Pad 1 [GND] of CRST1 on B.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0,1500 mm; actual 0,1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(182.0982 mm, 113.1130 mm): Segment of CRST1 on B.Silkscreen
+    @(182.6860 mm, 113.4730 mm): Pad 2 [/NRST] of CRST1 on B.Cu
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

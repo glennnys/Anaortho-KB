@@ -146,6 +146,11 @@
 (constraint clearance (min 0.2mm))
 (condition "A.isPlated() && A.Type != 'Via' && B.Type == 'track'"))
 
+(rule "allow internal footprint clearances"
+(constraint clearance (min 0mm))
+(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Parent == B.Parent"))
+
+
 # ----------------------------------- Board Outlines (PICK ONE) -------------------------------------
 #Default Routed Edge Clearance
 (rule "Trace to Outline"

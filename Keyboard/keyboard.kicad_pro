@@ -257,6 +257,10 @@
           "drill": 0.0
         },
         {
+          "diameter": 0.6,
+          "drill": 0.3
+        },
+        {
           "diameter": 0.7,
           "drill": 0.3
         }
@@ -559,7 +563,7 @@
       },
       {
         "name": "PWR",
-        "pcb_color": "rgb(223, 3, 39)",
+        "pcb_color": "rgb(186, 92, 0)",
         "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": ""
